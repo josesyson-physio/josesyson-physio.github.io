@@ -3,86 +3,94 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1c1e22">
+<title>Dr Syson Jose S, PT · Unseen to Unstoppable</title>
+<meta name="description" content="Physiotherapist by day, builder by night. The story of 14 products from MotionPlus Physio and Inclusive.Si, built for patients, clinics, students and athletes.">
+<meta name="theme-color" content="#0d0e10">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Dr Syson Jose S, PT · Physiotherapist and builder">
-<meta property="og:description" content="Seven tools that take physiotherapy to the next level: FindMyPhysio, Oleveo, Ctrl+Move, MotionPlus Assess, Posture Analysis, Learn Anywhere and Inclusive.si.">
+<meta property="og:title" content="Dr Syson Jose S, PT · Unseen to Unstoppable">
+<meta property="og:description" content="By day, I heal. By night, I build. 14 products for patients, clinics, students and athletes, from MotionPlus Physio and Inclusive.Si.">
 <meta property="og:image" content="https://josesyson-physio.github.io/syson.jpg">
 <meta property="og:url" content="https://josesyson-physio.github.io/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%231c1e22'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='32' font-weight='700' text-anchor='middle' fill='%23e3b04b'%3ES%3C/text%3E%3C/svg%3E">
-<title>Dr Syson Jose S, PT · Physiotherapist &amp; Builder</title>
-<meta name="description" content="Dr Syson Jose S, PT: physiotherapist building digital tools for rehabilitation.">
+<link rel="icon" href="img/mp-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Hanken+Grotesk:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
-<style>html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Michroma&family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: one moulded slab of dark armour. Soft raised and pressed surfaces lit by a light that follows the cursor; gold is the only colour. */
+/* The look: a dark moulded slab (soft neumorphic surfaces), gold as the only light, a faint woven armour texture and
+   small pointed notches as quiet detailing. The story is told in five acts, joined by a gold thread. */
 :root{
-  --base:#1c1e22;     /* the slab */
-  --hi:#272a30;       /* lit edge */
-  --lo:#0e0f11;       /* shadow edge */
-  --well:#17191c;     /* pressed recess */
-  --ink:#ece8df;      /* primary text */
-  --mute:#8d929b;     /* secondary text */
-  --gold:#e3b04b;     /* the one accent */
-  --gold-soft:rgba(227,176,75,.16);
-  --line:rgba(236,232,223,.07);
+  --base:#121316; --hi:#1d1f24; --lo:#060708; --well:#0e0f11; --deep:#0b0c0e;
+  --ink:#efe9dd; --mute:#8f939b; --dim:#5b5f67;
+  --gold:#e3b04b; --gold2:#f6d88f; --gold-soft:rgba(227,176,75,.14);
+  --line:rgba(239,233,221,.08);
   --display:"Michroma","Eurostile","Arial Black",sans-serif;
+  --serif:"Instrument Serif","Times New Roman",serif;
   --body:"Hanken Grotesk","Segoe UI",system-ui,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
-  --sx:7; --sy:7;     /* light direction, driven by the cursor */
-  --raise:calc(var(--sx)*1px) calc(var(--sy)*1px) 18px var(--lo),calc(var(--sx)*-1px) calc(var(--sy)*-1px) 18px var(--hi);
+  --sx:6; --sy:6;
+  --raise:calc(var(--sx)*1px) calc(var(--sy)*1px) 20px var(--lo),calc(var(--sx)*-1px) calc(var(--sy)*-1px) 20px var(--hi);
   --raise-sm:calc(var(--sx)*.5px) calc(var(--sy)*.5px) 10px var(--lo),calc(var(--sx)*-.5px) calc(var(--sy)*-.5px) 10px var(--hi);
   --press:inset calc(var(--sx)*.8px) calc(var(--sy)*.8px) 12px var(--lo),inset calc(var(--sx)*-.8px) calc(var(--sy)*-.8px) 12px var(--hi);
-  --gutter:clamp(16px,4vw,56px);
-  --r:28px;
+  --gutter:clamp(18px,4.5vw,64px);
+  --r:26px;
   color-scheme:dark;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{background:var(--base);color:var(--ink);font-family:var(--body);font-size:clamp(15px,.6vw + 12px,18px);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-/* woven armour texture, barely there */
-body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.55;
-  background:
-   linear-gradient(45deg,rgba(255,255,255,.016) 25%,transparent 25% 75%,rgba(255,255,255,.016) 75%) 0 0/8px 8px,
-   linear-gradient(-45deg,rgba(0,0,0,.14) 25%,transparent 25% 75%,rgba(0,0,0,.14) 75%) 4px 4px/8px 8px;
-  -webkit-mask:radial-gradient(ellipse 80% 70% at 50% 30%,#000,transparent 85%);mask:radial-gradient(ellipse 80% 70% at 50% 30%,#000,transparent 85%)}
-main,nav,footer{position:relative;z-index:1}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html,body{margin:0}
+body{background:var(--base);color:var(--ink);font-family:var(--body);font-size:clamp(15px,.55vw + 12.5px,18px);line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+[hidden]{display:none!important}
 a{color:inherit}
 ::selection{background:var(--gold);color:var(--base)}
 :focus-visible{outline:2px solid var(--gold);outline-offset:4px}
-.wrap{padding-inline:var(--gutter);max-width:1280px;margin-inline:auto}
-.mono{font-family:var(--mono);font-size:.7rem;letter-spacing:.16em;text-transform:uppercase}
+.wrap{padding-inline:var(--gutter);max-width:1320px;margin-inline:auto}
+.mono{font-family:var(--mono);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase}
 .gold{color:var(--gold)}
+.serif{font-family:var(--serif);font-weight:400}
+main,nav,footer{position:relative;z-index:2}
 
-/* ---------- surfaces ---------- */
-.raised{background:var(--base);box-shadow:var(--raise);border-radius:var(--r)}
+/* woven armour texture, revealed by a soft light that follows the cursor */
+.weave{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.9;
+  background:
+   linear-gradient(45deg,rgba(255,255,255,.022) 25%,transparent 25% 75%,rgba(255,255,255,.022) 75%) 0 0/8px 8px,
+   linear-gradient(-45deg,rgba(0,0,0,.25) 25%,transparent 25% 75%,rgba(0,0,0,.25) 75%) 4px 4px/8px 8px;
+  -webkit-mask:radial-gradient(520px circle at var(--mx,50%) var(--my,30%),#000,transparent 70%);mask:radial-gradient(520px circle at var(--mx,50%) var(--my,30%),#000,transparent 70%)}
+.glow{position:fixed;inset:0;pointer-events:none;z-index:1;
+  background:radial-gradient(700px circle at var(--mx,50%) var(--my,30%),rgba(227,176,75,.06),transparent 60%)}
+.grain{position:fixed;inset:-50%;pointer-events:none;z-index:60;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grain 1s steps(4) infinite}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+
+/* surfaces */
+.raised{background:linear-gradient(150deg,#16171b,#101114);box-shadow:var(--raise);border-radius:var(--r)}
 .pressed{background:var(--well);box-shadow:var(--press);border-radius:var(--r)}
-/* cowl notch: two small points along a top edge, used sparingly */
+/* the notch: two small points along a top edge, used sparingly */
 .notch{position:relative}
-.notch::before{content:"";position:absolute;top:-1px;left:50%;width:58px;height:9px;transform:translateX(-50%);background:var(--gold);opacity:.55;
+.notch::before{content:"";position:absolute;top:-1px;left:50%;width:58px;height:9px;transform:translateX(-50%);background:var(--gold);opacity:.6;z-index:3;
   clip-path:polygon(0 0,100% 0,84% 100%,78% 30%,70% 62%,30% 62%,22% 30%,16% 100%)}
 
 /* ---------- power-on intro ---------- */
-.boot{position:fixed;inset:0;z-index:200;background:var(--base);display:grid;place-items:center;cursor:pointer;
-  animation:bootOut .9s cubic-bezier(.7,0,.2,1) 2.7s forwards;clip-path:circle(150% at 50% 50%)}
-.boot .core{position:relative;width:180px;height:180px;border-radius:50%;display:grid;place-items:center;
-  box-shadow:9px 9px 22px var(--lo),-9px -9px 22px var(--hi);animation:coreIn .7s ease-out both}
-.boot .core::after{content:"";position:absolute;inset:18px;border-radius:50%;box-shadow:inset 6px 6px 12px var(--lo),inset -6px -6px 12px var(--hi);background:var(--well)}
-.boot svg{position:absolute;inset:-14px;width:208px;height:208px;transform:rotate(-90deg)}
-.boot .arc{fill:none;stroke:url(#bootGrad);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:610;stroke-dashoffset:610;animation:arc 1.3s cubic-bezier(.6,0,.2,1) .35s forwards}
-.boot .spin{position:absolute;inset:-14px;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 80%,rgba(227,176,75,.0) 80%,rgba(227,176,75,.55) 97%,transparent 100%);
-  -webkit-mask:radial-gradient(circle,transparent 96px,#000 97px,#000 104px,transparent 105px);mask:radial-gradient(circle,transparent 96px,#000 97px,#000 104px,transparent 105px);animation:spin 1.1s linear .9s 2 both}
-.boot .mono-mark{position:relative;z-index:1;font-family:var(--display);font-size:2.6rem;letter-spacing:.06em;color:var(--ink);
+.boot{position:fixed;inset:0;z-index:200;background:#0b0c0e;display:grid;place-items:center;cursor:pointer;
+  animation:bootOut 1s cubic-bezier(.7,0,.2,1) 3.1s forwards;clip-path:circle(150% at 50% 50%)}
+.boot .core{position:relative;width:170px;height:170px;border-radius:50%;display:grid;place-items:center;
+  box-shadow:9px 9px 22px #000,-9px -9px 22px #17181c;animation:coreIn .7s ease-out both}
+.boot .core::after{content:"";position:absolute;inset:18px;border-radius:50%;box-shadow:inset 6px 6px 12px #000,inset -6px -6px 12px #17181c;background:#0d0e10}
+.boot svg{position:absolute;inset:-14px;width:198px;height:198px;transform:rotate(-90deg)}
+.boot .arc{fill:none;stroke:url(#bootGrad);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:590;stroke-dashoffset:590;animation:arc 1.3s cubic-bezier(.6,0,.2,1) .35s forwards}
+.boot .spin{position:absolute;inset:-14px;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 80%,rgba(227,176,75,.55) 97%,transparent 100%);
+  -webkit-mask:radial-gradient(circle,transparent 60%,#000 61%,#000 63%,transparent 64%);mask:radial-gradient(circle,transparent 60%,#000 61%,#000 63%,transparent 64%);animation:spin 1.6s linear .2s infinite;opacity:.8}
+.boot .mono-mark{position:relative;z-index:1;font-family:var(--display);font-size:2.4rem;letter-spacing:.06em;
   background:linear-gradient(100deg,var(--ink) 40%,var(--gold) 50%,var(--ink) 60%) 0 0/300% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
-  animation:markIn .6s ease-out 1.1s both,shine 1.2s ease-in-out 1.5s both}
-.boot .hello{position:absolute;top:calc(50% + 130px);left:0;right:0;text-align:center;font-family:var(--display);font-size:.8rem;letter-spacing:.5em;color:var(--mute);animation:helloIn .8s ease-out 1.6s both}
+  animation:markIn .8s ease-out .9s both,shine 1.6s ease-in-out 1.4s both}
+.boot .hello{position:absolute;top:calc(50% + 120px);left:0;right:0;text-align:center;font-family:var(--display);font-size:.72rem;letter-spacing:.5em;color:var(--mute);animation:helloIn 1s ease-out 1.7s both}
+.boot .hello b{color:var(--gold);font-weight:400}
 .boot .skip{position:absolute;bottom:calc(28px + env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;color:var(--mute);opacity:.6}
-@keyframes coreIn{from{box-shadow:0 0 0 var(--lo),0 0 0 var(--hi);transform:scale(.92)}}
+@keyframes coreIn{from{box-shadow:0 0 0 #000,0 0 0 #17181c;transform:scale(.92)}}
 @keyframes arc{to{stroke-dashoffset:0}}
-@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}
 @keyframes markIn{from{opacity:0;transform:scale(.7);filter:blur(6px)}}
 @keyframes shine{from{background-position:100% 0}to{background-position:0 0}}
 @keyframes helloIn{from{opacity:0;letter-spacing:1.2em}}
@@ -90,45 +98,304 @@ a{color:inherit}
 .boot.done{display:none}
 
 /* ---------- nav ---------- */
-nav{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));left:0;right:0;z-index:50;pointer-events:none}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.mark{pointer-events:auto;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;text-decoration:none;font-family:var(--display);font-size:1rem;background:var(--base);box-shadow:var(--raise-sm);transition:box-shadow .25s}
-.mark:active{box-shadow:var(--press)}
-.navbar{pointer-events:auto;display:flex;gap:4px;padding:6px;border-radius:40px;background:rgba(28,30,34,.86);backdrop-filter:blur(10px);box-shadow:var(--raise-sm);list-style:none;margin:0}
-.navbar a{display:block;text-decoration:none;color:var(--mute);padding:9px 16px;border-radius:30px;font-size:.88rem;font-weight:500;transition:color .2s,box-shadow .25s,background .25s}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;padding-top:calc(14px + env(safe-area-inset-top,0px));pointer-events:none}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.mark{pointer-events:auto;width:50px;height:50px;border-radius:50%;display:grid;place-items:center;background:var(--base);box-shadow:var(--raise-sm)}
+.mark img{width:28px;height:28px}
+.navbar{pointer-events:auto;display:flex;gap:2px;padding:6px;border-radius:40px;background:rgba(18,19,22,.78);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:var(--raise-sm);list-style:none;margin:0}
+.navbar a{display:block;text-decoration:none;color:var(--mute);padding:9px 15px;border-radius:30px;font-size:.86rem;font-weight:500;transition:color .2s,box-shadow .25s,background .25s}
 .navbar a:hover{color:var(--ink)}
 .navbar a.on{color:var(--gold);background:var(--well);box-shadow:var(--press)}
-@media (max-width:700px){.navbar li:nth-child(n+4){display:none}.navbar a{padding:8px 12px}}
+@media (max-width:760px){.navbar .opt{display:none}.navbar a{padding:8px 12px;font-size:.8rem}}
 .progress{position:fixed;left:0;top:0;height:2px;width:var(--p,0%);background:linear-gradient(90deg,transparent,var(--gold));z-index:51}
 
+/* ---------- the gold thread: the story's spine, with an act marker for each chapter ---------- */
+.thread{position:fixed;left:calc(10px + env(safe-area-inset-left,0px));top:50%;transform:translateY(-50%);z-index:40;display:flex;flex-direction:column;align-items:center;gap:0;opacity:0;transition:opacity .5s}
+.thread.on{opacity:1}
+.thread a{position:relative;display:grid;place-items:center;width:26px;height:26px;margin:6px 0;border-radius:50%;text-decoration:none;font-family:var(--serif);font-size:.82rem;color:var(--dim);background:var(--base);box-shadow:var(--raise-sm);transition:color .3s,box-shadow .3s}
+.thread a::after{content:attr(data-t);position:absolute;left:36px;white-space:nowrap;font-family:var(--mono);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);opacity:0;transform:translateX(-6px);transition:.3s;pointer-events:none}
+.thread a.on{color:var(--gold);box-shadow:var(--press),0 0 14px rgba(227,176,75,.35)}
+.thread a:hover::after,.thread a:focus-visible::after{opacity:1;transform:none}
+.thread i{display:block;width:1px;height:18px;background:linear-gradient(var(--gold),transparent);opacity:.35}
+@media (max-width:1100px){.thread{display:none}}
+
 /* ---------- hero ---------- */
-.hero{padding-block:clamp(120px,16vh,170px) clamp(60px,9vw,120px);overflow-x:clip}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(40px,6vw,90px);align-items:center}
-@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.lens-wrap{order:-1}}
-.chips{display:flex;flex-wrap:wrap;gap:12px}
-.chip{display:inline-flex;align-items:center;gap:.6rem;padding:9px 16px;border-radius:30px;background:var(--base);box-shadow:var(--raise-sm);color:var(--mute)}
-.chip .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 var(--gold);animation:pulse 2.2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(227,176,75,0)}100%{box-shadow:0 0 0 0 rgba(227,176,75,0)}}
-h1{font-family:var(--display);font-weight:400;font-size:clamp(2rem,5.2vw,4.4rem);line-height:1.08;margin:28px 0 18px;letter-spacing:.01em;text-wrap:balance}
-h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding-block:clamp(110px,14vh,160px) clamp(50px,8vh,90px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(30px,5vw,80px);align-items:center;width:100%}
+.brandrow{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.brandrow img.mp{height:30px;width:auto;opacity:.92}
+.brandrow .sep{width:1px;height:22px;background:var(--line)}
+.brandrow .isi-brand{font-family:var(--body);font-weight:500;font-size:1.02rem;letter-spacing:.01em;color:var(--ink);display:flex;align-items:center;gap:8px}
+.brandrow .isi-brand svg{width:28px;height:28px}
+.brandrow .isi-brand b{color:#7b7bff;font-weight:700}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(2.1rem,5.6vw,5rem);line-height:1.05;margin:34px 0 20px;letter-spacing:-.005em}
+h1 .line{display:block;overflow:hidden;padding-bottom:.08em}
 h1 .line > span{display:inline-block}
-h1 .suffix{color:var(--gold);font-size:.42em;letter-spacing:.2em;vertical-align:.95em;margin-left:.3em}
-.lede{font-size:clamp(1.1rem,1.5vw,1.35rem);font-weight:300;color:var(--mute);max-width:40ch;margin:0 0 34px;text-wrap:balance}
+h1 em{font-style:normal;background:linear-gradient(100deg,#b8862c,var(--gold2) 45%,var(--gold) 60%,#a47420);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.lede{font-size:clamp(1.05rem,1.4vw,1.3rem);font-weight:300;color:var(--mute);max-width:46ch;margin:0 0 32px}
 .lede b{color:var(--ink);font-weight:500}
-.ctas{display:flex;flex-wrap:wrap;gap:18px}
-.btn{font:inherit;font-weight:600;font-size:.95rem;cursor:pointer;border:0;text-decoration:none;color:var(--ink);background:var(--base);box-shadow:var(--raise-sm);
-  padding:16px 28px;border-radius:40px;display:inline-flex;align-items:center;gap:.7rem;transition:box-shadow .25s,color .25s,transform .15s}
-.btn:hover{color:var(--gold)}
-.btn:active{box-shadow:var(--press);transform:scale(.98)}
-.btn.primary{color:var(--base);background:linear-gradient(145deg,#efc263,#c9952f);box-shadow:var(--raise-sm),inset 0 1px 0 rgba(255,255,255,.35)}
-.btn.primary:hover{color:var(--base);filter:brightness(1.06)}
-/* link buttons: a pressed track with a raised knob. Swipe the knob, or press and hold, to open. */
+.ctas{display:flex;flex-wrap:wrap;gap:16px}
+.namecard{margin-top:38px;display:flex;align-items:center;gap:14px;color:var(--mute)}
+.namecard b{color:var(--ink);font-weight:600}
+.namecard .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 0 var(--gold);animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(227,176,75,.55)}70%{box-shadow:0 0 0 10px rgba(227,176,75,0)}100%{box-shadow:0 0 0 0 rgba(227,176,75,0)}}
+
+/* portrait inside a lens, ringed by every product's logo */
+.lens{position:relative;width:min(100%,500px);aspect-ratio:1;margin-inline:auto;container-type:inline-size}
+.lens .orbit{position:absolute;inset:0;border-radius:50%;border:1px dashed rgba(227,176,75,.18);animation:spin 80s linear infinite}
+.lens .orbit .lg{position:absolute;left:50%;top:50%;width:50px;height:50px;margin:-25px;border-radius:15px;display:grid;place-items:center;background:var(--base);box-shadow:var(--raise-sm);
+  transform:rotate(var(--a)) translateY(-50cqw) rotate(calc(var(--a) * -1))}
+.lens .orbit .lg > *{animation:spin 80s linear infinite reverse;width:34px;height:34px;border-radius:9px;object-fit:cover}
+.lens .frame{position:absolute;inset:13%;border-radius:50%;padding:12px;background:var(--base);box-shadow:var(--raise)}
+.lens .frame::after{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 210deg,transparent 0 60%,rgba(227,176,75,.7) 75%,transparent 90%);
+  -webkit-mask:radial-gradient(circle,transparent calc(50% - 2px),#000 calc(50% - 1px));mask:radial-gradient(circle,transparent calc(50% - 2px),#000 calc(50% - 1px));animation:spin 9s linear infinite}
+.lens .photo{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden;box-shadow:var(--press)}
+.lens .photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.12) brightness(.85);transition:filter 1.2s}
+.lens:hover .photo img{filter:grayscale(.15) contrast(1.05) brightness(.95)}
+.lens .photo::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(227,176,75,.22),transparent 55%),linear-gradient(transparent 55%,rgba(10,10,12,.55));mix-blend-mode:normal}
+.lens .scanline{position:absolute;left:0;right:0;height:2px;top:0;background:linear-gradient(90deg,transparent,var(--gold2),transparent);box-shadow:0 0 18px var(--gold);opacity:.7;animation:scanY 5s ease-in-out infinite}
+@keyframes scanY{0%,100%{top:8%}50%{top:90%}}
+.lens .tag{position:absolute;left:50%;transform:translateX(-50%);bottom:9%;text-align:center;white-space:nowrap;padding:10px 14px;border-radius:14px;background:rgba(18,19,22,.85);backdrop-filter:blur(8px);box-shadow:var(--raise-sm);line-height:1.3}
+.lens .tag b{display:block;font-size:.9rem}
+.lens .tag span{color:var(--gold)}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr}.lens{width:min(86vw,420px);order:-1}}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:-10px}
+.stat{padding:22px 20px}
+.stat b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(1.6rem,3vw,2.4rem);color:var(--gold);line-height:1.1}
+.stat span{color:var(--mute)}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- prologue: words light up as you scroll ---------- */
+.prologue{position:relative;height:260vh}
+.prologue .stick{position:sticky;top:0;height:100svh;display:grid;place-items:center;overflow:hidden}
+.prologue .bg{position:absolute;inset:0;background:url(img/anat-neuro.webp) center/cover no-repeat;opacity:.22;transform:scale(1.15);filter:saturate(.6)}
+.prologue .bg::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 20%,var(--base) 75%)}
+.prologue .say{position:relative;max-width:28ch;margin:0 auto;padding-inline:var(--gutter);text-align:center;font-family:var(--serif);font-size:clamp(1.7rem,3.3vw,3.1rem);line-height:1.15}
+.prologue .say .w{opacity:.12;transition:opacity .25s,color .25s}
+.prologue .say .w.on{opacity:1}
+.prologue .say .w.g.on{color:var(--gold)}
+.prologue .kicker{position:absolute;top:calc(110px + env(safe-area-inset-top,0px));left:0;right:0;text-align:center;color:var(--gold)}
+
+/* ---------- acts ---------- */
+.act{position:relative;padding-top:clamp(40px,8vh,90px)}
+.act-open{position:relative;min-height:92svh;display:grid;align-items:end;overflow:hidden;border-radius:0}
+.act-open .bg{position:absolute;inset:0;overflow:hidden;clip-path:inset(var(--ci,12%) var(--ci,12%) round 40px)}
+.act-open .bg img{width:100%;height:120%;object-fit:cover;object-position:var(--pos,center);transform:translateY(var(--py,0)) scale(1.05);filter:saturate(.85) brightness(.75)}
+.act-open .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,19,22,.1) 20%,rgba(18,19,22,.65) 65%,var(--base) 98%)}
+.act-open .wrap{position:relative;width:100%;padding-bottom:clamp(40px,8vh,90px)}
+.numeral{font-family:var(--serif);font-style:italic;font-size:clamp(5rem,14vw,12rem);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(227,176,75,.7);display:block;margin-bottom:10px}
+.act-open h2{font-family:var(--display);font-weight:400;font-size:clamp(1.9rem,5vw,4.2rem);line-height:1.05;margin:0 0 18px}
+.act-open p.lead{font-family:var(--serif);font-size:clamp(1.3rem,2.2vw,2rem);line-height:1.3;max-width:30ch;margin:0;color:#d9d3c7}
+.act-open .chip{display:inline-flex;gap:10px;align-items:center;margin-bottom:22px;color:var(--gold);padding:8px 14px;border-radius:30px;background:rgba(18,19,22,.7);backdrop-filter:blur(8px)}
+
+/* a product case */
+.case{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,96px);align-items:center;padding-block:clamp(60px,11vh,130px);border-top:1px solid var(--line)}
+.case:first-of-type{border-top:0}
+.case.flip .visual{order:2}
+.case > *{min-width:0}
+.case .who{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+.logo-tile{flex:none;width:64px;height:64px;border-radius:18px;display:grid;place-items:center;background:var(--base);box-shadow:var(--raise-sm);overflow:hidden}
+.logo-tile img,.logo-tile svg{width:44px;height:44px;border-radius:11px;object-fit:cover}
+.logo-tile.full img{width:64px;height:64px;border-radius:0}
+.case h3{font-family:var(--display);font-weight:400;font-size:clamp(1.4rem,2.6vw,2.2rem);line-height:1.15;margin:0}
+.case .status{display:inline-flex;align-items:center;gap:8px;margin-top:6px;color:var(--mute)}
+.case .status i{width:7px;height:7px;border-radius:50%;background:#5fd39a;box-shadow:0 0 10px #5fd39a}
+.case .status.lab i{background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.case .hook{font-family:var(--serif);font-size:clamp(1.5rem,2.5vw,2.2rem);line-height:1.2;margin:0 0 26px;color:var(--ink)}
+.beats{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:12px}
+.beats li{display:grid;grid-template-columns:92px 1fr;gap:16px;padding:14px 18px;border-radius:18px;background:var(--well);box-shadow:var(--press);color:var(--mute)}
+.beats li b{font-family:var(--mono);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:500;padding-top:4px}
+.beats li span{color:#cfc9bd}
+.metrics{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 28px}
+.metrics span{padding:8px 14px;border-radius:30px;background:var(--base);box-shadow:var(--raise-sm);font-size:.85rem;color:var(--mute)}
+.metrics span b{color:var(--gold);font-weight:600;margin-right:4px}
+@media (max-width:900px){.case{grid-template-columns:1fr}.case.flip .visual{order:0}.beats li{grid-template-columns:1fr;gap:2px}}
+
+/* device frames */
+.visual{position:relative;perspective:1400px;display:flex;justify-content:center;align-items:center;min-height:420px}
+.visual .halo{position:absolute;inset:8% 10%;border-radius:50%;background:radial-gradient(circle,rgba(227,176,75,.16),transparent 65%);filter:blur(10px)}
+.tilt{position:relative;transform-style:preserve-3d;transition:transform .4s cubic-bezier(.2,.8,.2,1);transform:rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg))}
+.phone{position:relative;width:min(240px,58vw);aspect-ratio:9/19;border-radius:38px;padding:9px;background:linear-gradient(145deg,#26282e,#0a0a0c);box-shadow:0 40px 80px -20px rgba(0,0,0,.8),0 0 0 1px rgba(227,176,75,.25),inset 0 1px 0 rgba(255,255,255,.08)}
+.phone::before{content:"";position:absolute;top:16px;left:50%;width:70px;height:18px;margin-left:-35px;border-radius:12px;background:#050506;z-index:3}
+.phone .scr{width:100%;height:100%;border-radius:30px;overflow:hidden;background:#000;position:relative}
+.phone .scr img{width:100%;height:100%;object-fit:cover;object-position:top}
+.phone .scr::after,.win .scr::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.1),transparent 35%);pointer-events:none}
+.duo{display:flex;align-items:center}
+.duo .phone:nth-child(2){margin-left:-60px;transform:translateZ(-80px) translateY(40px) scale(.9);filter:brightness(.7)}
+.trio .phone:nth-child(1){margin-right:-90px;transform:translateZ(-80px) scale(.86) rotateY(18deg);filter:brightness(.6)}
+.trio .phone:nth-child(3){margin-left:-90px;transform:translateZ(-80px) scale(.86) rotateY(-18deg);filter:brightness(.6)}
+.trio .phone:nth-child(2){z-index:2}
+.trio{display:flex;align-items:center}
+.win{position:relative;width:min(560px,90vw);border-radius:18px;padding:30px 8px 8px;background:linear-gradient(145deg,#24262b,#0b0b0d);box-shadow:0 40px 80px -24px rgba(0,0,0,.85),0 0 0 1px rgba(227,176,75,.22)}
+.win::before{content:"";position:absolute;top:12px;left:14px;width:8px;height:8px;border-radius:50%;background:#3a3c42;box-shadow:14px 0 0 #3a3c42,28px 0 0 #3a3c42}
+.win .scr{border-radius:11px;overflow:hidden;position:relative}
+.win .scr img{width:100%}
+.win.second{position:absolute;width:min(300px,52vw);right:-6%;bottom:-14%;transform:translateZ(60px)}
+@media (max-width:600px){.duo .phone:nth-child(2){margin-left:-90px}.trio .phone{width:42vw}.trio .phone:nth-child(1){margin-right:-26vw}.trio .phone:nth-child(3){margin-left:-26vw}.win.second{right:-2%;bottom:-18%}}
+
+/* designed graphics where there is no public screen to show */
+.art{position:relative;width:min(440px,86vw);aspect-ratio:1;border-radius:36px;display:grid;place-items:center;overflow:hidden}
+.art svg{width:86%;height:86%}
+
+/* interlude between acts */
+.interlude{position:relative;padding-block:clamp(90px,18vh,200px);text-align:center;overflow:hidden}
+.interlude::before{content:"";position:absolute;left:50%;top:0;width:1px;height:clamp(60px,12vh,130px);background:linear-gradient(transparent,var(--gold))}
+.interlude p{font-family:var(--serif);font-size:clamp(1.7rem,3.6vw,3.2rem);line-height:1.2;max-width:24ch;margin:0 auto;padding-inline:var(--gutter)}
+.interlude p em{color:var(--gold)}
+.interlude small{display:block;margin-top:22px;color:var(--mute)}
+
+/* ---------- ecosystem map ---------- */
+.eco{padding-block:clamp(80px,14vh,160px)}
+.sec-head{display:flex;flex-direction:column;gap:14px;margin-bottom:clamp(34px,6vh,60px)}
+.sec-head .mono{color:var(--gold)}
+.sec-head h2{font-family:var(--display);font-weight:400;font-size:clamp(1.6rem,3.6vw,3rem);line-height:1.12;margin:0;max-width:26ch}
+.sec-head p{color:var(--mute);max-width:60ch;margin:0}
+.map{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.map a{position:relative;display:flex;flex-direction:column;gap:12px;padding:20px;text-decoration:none;border-radius:22px;background:var(--base);box-shadow:var(--raise-sm);transition:box-shadow .3s,transform .3s}
+.map a:hover{box-shadow:var(--raise),0 0 0 1px rgba(227,176,75,.35);transform:translateY(-3px)}
+.map .mt{width:44px;height:44px;border-radius:12px;overflow:hidden;display:grid;place-items:center}
+.map .mt img,.map .mt svg{width:44px;height:44px;object-fit:cover}
+.map b{font-weight:600;font-size:.98rem;line-height:1.25}
+.map small{color:var(--mute);font-size:.8rem;line-height:1.35}
+.map .act-n{position:absolute;top:16px;right:18px;font-family:var(--serif);font-style:italic;color:var(--dim)}
+.map .group{grid-column:1/-1;margin-top:10px;color:var(--gold)}
+@media (max-width:1000px){.map{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:600px){.map{grid-template-columns:repeat(2,1fr)}.map a{padding:16px}}
+
+/* ---------- Inclusive.Si ---------- */
+.isi{position:relative;padding-block:clamp(60px,12vh,140px) clamp(60px,10vh,120px);overflow:hidden}
+.eye{position:relative;width:min(560px,90vw);aspect-ratio:1;margin:0 auto 20px;display:grid;place-items:center}
+.eye .ripple{position:absolute;inset:0;border-radius:50%;border:1px solid rgba(123,123,255,.25);animation:ripple 6s ease-out infinite;opacity:0}
+.eye .ripple:nth-child(2){animation-delay:1.5s}.eye .ripple:nth-child(3){animation-delay:3s}.eye .ripple:nth-child(4){animation-delay:4.5s}
+@keyframes ripple{0%{transform:scale(.25);opacity:.9}100%{transform:scale(1);opacity:0}}
+.eye svg{width:56%;position:relative}
+.eye .lid{transform-origin:50% 50%;animation:blink 6s infinite}
+@keyframes blink{0%,46%,54%,100%{transform:scaleY(1)}50%{transform:scaleY(.08)}}
+.eye .iris{transform-origin:100px 60px;animation:spin 14s linear infinite}
+.isi .title{text-align:center}
+.isi .title h2{font-family:var(--body);font-weight:300;font-size:clamp(2.6rem,7vw,5.6rem);margin:0;letter-spacing:-.02em;line-height:1}
+.isi .title h2 b{color:#7b7bff;font-weight:700}
+.isi .title .mono{color:var(--mute);letter-spacing:.42em}
+.isi .quote{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.6rem);text-align:center;max-width:22ch;margin:40px auto 60px;line-height:1.2}
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.pillar{padding:26px 22px}
+.pillar .ring{width:54px;height:54px;margin-bottom:16px}
+.pillar .ring circle{fill:none;stroke-width:4}
+.pillar .ring .bg{stroke:var(--well)}
+.pillar .ring .fg{stroke:#7b7bff;stroke-linecap:round;stroke-dasharray:138;stroke-dashoffset:138;transition:stroke-dashoffset 1.6s cubic-bezier(.2,.8,.2,1)}
+.pillar.on .ring .fg{stroke-dashoffset:var(--off,20)}
+.pillar h4{margin:0 0 6px;font-size:1.05rem}
+.pillar p{margin:0;color:var(--mute);font-size:.93rem}
+.journey{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:56px;position:relative}
+.journey::before{content:"";position:absolute;left:8%;right:8%;top:22px;height:1px;background:linear-gradient(90deg,var(--dim),#7b7bff,var(--gold))}
+.journey div{text-align:center;padding:0 14px;position:relative}
+.journey div::before{content:"";display:block;width:12px;height:12px;border-radius:50%;margin:16px auto 18px;background:var(--base);box-shadow:0 0 0 2px #7b7bff,0 0 16px #7b7bff}
+.journey div:last-child::before{box-shadow:0 0 0 2px var(--gold),0 0 16px var(--gold)}
+.journey h4{font-family:var(--display);font-weight:400;font-size:1rem;margin:0 0 6px;letter-spacing:.04em}
+.journey p{margin:0 auto;color:var(--mute);font-size:.92rem;max-width:28ch}
+.milestones{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:60px}
+.milestones div{padding:18px 20px}
+.milestones span{color:var(--gold)}
+.milestones b{display:block;font-weight:600;margin-top:4px}
+@media (max-width:900px){.pillars,.milestones{grid-template-columns:repeat(2,1fr)}.journey{grid-template-columns:1fr;gap:26px}.journey::before{display:none}}
+
+/* ---------- road ahead ---------- */
+.road{padding-block:clamp(80px,14vh,150px)}
+.route{list-style:none;margin:0;padding:0 0 0 34px;position:relative;display:grid;gap:18px;--route:0}
+.route::before{content:"";position:absolute;left:10px;top:8px;bottom:8px;width:2px;background:var(--well);box-shadow:var(--press);border-radius:2px}
+.route::after{content:"";position:absolute;left:10px;top:8px;width:2px;height:calc((100% - 16px)*var(--route));background:linear-gradient(var(--gold),var(--gold2));box-shadow:0 0 12px var(--gold);border-radius:2px}
+.route li{padding:22px 26px;position:relative}
+.route li::before{content:"";position:absolute;left:-30px;top:30px;width:12px;height:12px;border-radius:50%;background:var(--base);box-shadow:0 0 0 2px var(--dim)}
+.route li.now::before{box-shadow:0 0 0 2px var(--gold),0 0 14px var(--gold)}
+.route .mono{color:var(--gold)}
+.route h4{margin:6px 0 4px;font-size:1.15rem}
+.route p{margin:0;color:var(--mute)}
+.road .cols{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,90px);align-items:start}
+.arsenal{display:flex;flex-wrap:wrap;gap:12px}
+.arsenal span{padding:12px 18px;border-radius:16px;background:var(--base);box-shadow:var(--raise-sm);color:#cfc9bd;font-size:.93rem}
+.arsenal span b{color:var(--gold);font-weight:600;font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;display:block}
+@media (max-width:900px){.road .cols{grid-template-columns:1fr}}
+
+/* ---------- contact: light the signal ---------- */
+.contact{position:relative;text-align:center;padding-block:clamp(250px,36vh,360px) clamp(80px,12vh,140px);overflow:hidden}
+.beam{position:absolute;left:50%;top:150px;width:300px;height:100%;opacity:.8;transform-origin:50% 100%;transform:translateX(-50%) rotate(-12deg) scaleY(0);
+  background:linear-gradient(to top,rgba(246,216,143,.35),rgba(227,176,75,.08) 60%,transparent);clip-path:polygon(46% 100%,54% 100%,100% 0,0 0);filter:blur(14px);transition:transform 1.4s cubic-bezier(.2,.8,.2,1);pointer-events:none}
+.contact.lit .beam{transform:translateX(-50%) rotate(-12deg) scaleY(1)}
+.contact .sky{position:absolute;left:50%;top:20px;width:220px;height:220px;margin-left:-110px;transform:translateX(-120px) scale(.6);opacity:0;transition:opacity 1.2s .5s,transform 1.4s .4s;pointer-events:none;
+  border-radius:50%;background:radial-gradient(circle,rgba(246,216,143,.35),rgba(227,176,75,.08) 55%,transparent 70%);display:grid;place-items:center}
+.contact .sky span{font-family:var(--display);font-size:4.4rem;color:rgba(12,13,15,.75)}
+.contact.lit .sky{opacity:1;transform:translateX(-120px) scale(1)}
+.contact h2{position:relative;font-family:var(--display);font-weight:400;font-size:clamp(1.8rem,4.4vw,3.6rem);margin:16px 0 14px}
+.contact .sub{position:relative;color:var(--mute);max-width:52ch;margin:0 auto 40px}
+.power{position:relative;width:118px;height:118px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;margin:0 auto;color:var(--mute);background:var(--base);box-shadow:var(--raise);transition:box-shadow .3s,color .3s}
+.power svg{width:40px;height:40px}
+.power[aria-expanded="true"]{color:var(--gold);box-shadow:var(--press),0 0 40px rgba(227,176,75,.25)}
+.power-label{position:relative;margin-top:18px;color:var(--mute)}
+.reveal{position:relative;display:grid;justify-items:center;gap:22px;margin-top:50px}
+.qr{padding:16px;display:grid;justify-items:center;gap:10px}
+.qr img{width:150px;height:150px;border-radius:12px;background:#fff;padding:6px}
+.qr span{color:var(--mute)}
+.links{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+
+
+/* contact channels: each profile is a tuned-in frequency card */
+.channels{display:grid;grid-template-columns:1.15fr 1fr 1fr;grid-template-rows:auto auto;gap:18px;width:min(1000px,100%);text-align:left;perspective:1200px}
+.chan{position:relative;display:flex;flex-direction:column;gap:6px;padding:24px;border-radius:26px;text-decoration:none;color:var(--ink);overflow:hidden;
+  background:linear-gradient(150deg,#16171b,#101114);box-shadow:var(--raise);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .4s}
+.chan::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .4s;
+  background:radial-gradient(420px circle at var(--cx,50%) var(--cy,0%),color-mix(in srgb,var(--c) 22%,transparent),transparent 60%)}
+.chan::after{content:"";position:absolute;left:24px;right:24px;top:0;height:2px;background:linear-gradient(90deg,transparent,var(--c),transparent);opacity:.55}
+.chan:hover,.chan:focus-visible{transform:translateY(-6px) rotateX(4deg);box-shadow:var(--raise),0 0 0 1px color-mix(in srgb,var(--c) 45%,transparent),0 24px 60px -20px color-mix(in srgb,var(--c) 45%,transparent)}
+.chan:hover::before,.chan:focus-visible::before{opacity:1}
+.chan .freq{color:var(--c);opacity:.85}
+.chan .ico{width:58px;height:58px;margin:12px 0 10px;border-radius:18px;display:grid;place-items:center;color:var(--c);background:var(--well);box-shadow:var(--press)}
+.chan .ico svg{width:28px;height:28px;filter:drop-shadow(0 0 8px color-mix(in srgb,var(--c) 60%,transparent))}
+.chan b{font-family:var(--display);font-weight:400;font-size:1.15rem;letter-spacing:.02em}
+.chan small{color:var(--mute);font-size:.88rem;line-height:1.45}
+.chan code{font-family:var(--mono);font-size:.78rem;color:#cfc9bd;margin-top:6px}
+.chan .bars{display:flex;align-items:flex-end;gap:3px;height:16px;margin-top:auto;padding-top:18px}
+.chan .bars i{width:4px;border-radius:2px;background:var(--c);opacity:.25;height:30%;animation:bar 1.4s ease-in-out infinite}
+.chan .bars i:nth-child(2){height:50%;animation-delay:.1s}.chan .bars i:nth-child(3){height:70%;animation-delay:.2s}.chan .bars i:nth-child(4){height:85%;animation-delay:.3s}.chan .bars i:nth-child(5){height:100%;animation-delay:.4s}
+@keyframes bar{0%,100%{opacity:.25}50%{opacity:1}}
+.chan .go{position:absolute;right:24px;bottom:22px;font-weight:600;font-size:.88rem;color:var(--c);transform:translateX(-6px);opacity:.7;transition:.35s}
+.chan:hover .go{transform:none;opacity:1}
+.chan.wa{grid-row:span 2}
+.chan .qrwrap{margin:18px 0 4px;align-self:flex-start;padding:10px;border-radius:18px;background:var(--well);box-shadow:var(--press)}
+.chan .qrwrap img{width:150px;height:150px;border-radius:10px;background:#fff;padding:6px}
+.chan.li{grid-column:span 2}
+@media (max-width:900px){.channels{grid-template-columns:1fr 1fr}.chan.wa{grid-row:auto;grid-column:span 2}.chan.li{grid-column:span 2}}
+@media (max-width:560px){.channels{grid-template-columns:1fr}.chan.wa,.chan.li{grid-column:auto}}
+@media (prefers-reduced-motion:reduce){.chan .bars i{animation:none;opacity:.8}}
+
+footer{padding:40px 0 calc(40px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;color:var(--mute)}
+footer img{height:22px;width:auto;opacity:.75}
+.li-link{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:30px;text-decoration:none;color:var(--ink);background:var(--base);box-shadow:var(--raise-sm);transition:color .2s}
+.li-link:hover{color:var(--gold)}
+.namecard{flex-wrap:wrap}
+
+/* explore meter */
+.explore{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:45;display:flex;align-items:center;gap:12px;padding:8px 16px 8px 8px;border-radius:40px;text-decoration:none;
+  background:rgba(18,19,22,.85);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:var(--raise-sm);transition:opacity .4s,transform .4s}
+.explore.hide{opacity:0;transform:translateY(20px);pointer-events:none}
+.explore svg{width:44px;height:44px;transform:rotate(-90deg)}
+.explore circle{fill:none;stroke-width:3}
+.explore .ring-bg{stroke:var(--well)}
+.explore .ring{stroke:var(--gold);stroke-linecap:round;stroke-dasharray:113;stroke-dashoffset:calc(113 - 113*var(--ex,0));transition:stroke-dashoffset .6s}
+.explore .pct{position:absolute;left:8px;width:44px;text-align:center;font-family:var(--mono);font-size:.62rem;color:var(--gold)}
+.explore .ex-t{display:flex;flex-direction:column;line-height:1.25}
+.explore small{color:var(--mute);font-size:.7rem}
+.explore .ex-t span{font-size:.85rem;font-weight:600}
+@media (max-width:600px){.explore .ex-t small{display:none}.explore{padding-right:14px}}
+
+/* link buttons become sliders: swipe the knob or press and hold to open */
+.btn{font:inherit;font-weight:600;font-size:.95rem;text-decoration:none;color:var(--ink);display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:16px 26px;border-radius:40px;background:var(--base);box-shadow:var(--raise-sm)}
 .glide{--p:0;--tx:150px;position:relative;display:inline-flex;align-items:center;gap:.55rem;height:56px;min-width:220px;padding:0 24px 0 68px;border-radius:40px;
   background:var(--well);box-shadow:var(--press);overflow:hidden;isolation:isolate;
   color:var(--ink);text-decoration:none;font-weight:600;font-size:.92rem;white-space:nowrap;
   cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;transition:box-shadow .3s}
 .glide:active{cursor:grabbing}
-.glide:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
 .glide::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
   background:linear-gradient(100deg,transparent 42%,rgba(255,236,190,.08) 50%,transparent 58%) 0 0/250% 100%;animation:sheen 4s linear infinite}
 @keyframes sheen{from{background-position:150% 0}to{background-position:-50% 0}}
@@ -152,654 +419,688 @@ h1 .suffix{color:var(--gold);font-size:.42em;letter-spacing:.2em;vertical-align:
 .glide.spring .g-knob,.glide.spring .g-fill{transition:transform .5s cubic-bezier(.3,1.45,.5,1),width .5s cubic-bezier(.3,1.45,.5,1)}
 .glide.nudge .g-knob{animation:nudge .7s cubic-bezier(.3,1.6,.5,1)}
 @keyframes nudge{0%,100%{transform:translateX(0)}30%{transform:translateX(30px)}}
-.ch-text .glide{align-self:flex-start;margin-top:6px}
 @media (max-width:600px){.links .glide,.ctas .glide{width:100%}}
-@media (prefers-reduced-motion:reduce){.glide::after,.glide .g-hint i,.glide.holding .g-knob{animation:none}.glide .g-hint i{opacity:.6}}
-.scan-line{margin-top:30px;color:var(--mute);min-height:1.5em}
-.scan-line b{color:var(--gold);font-weight:500}
-
-/* portrait lens */
-.lens-wrap{display:grid;place-items:center;perspective:1000px}
-.lens{position:relative;width:min(460px,84vw);aspect-ratio:1;max-width:100%;border-radius:50%;background:var(--base);box-shadow:var(--raise);transform-style:preserve-3d;transition:transform .2s ease-out}
-.lens::before{content:"";position:absolute;inset:0;border-radius:50%;opacity:.7;
-  background:linear-gradient(45deg,rgba(255,255,255,.025) 25%,transparent 25% 75%,rgba(255,255,255,.025) 75%) 0 0/6px 6px,linear-gradient(-45deg,rgba(0,0,0,.2) 25%,transparent 25% 75%,rgba(0,0,0,.2) 75%) 3px 3px/6px 6px}
-.ticks{position:absolute;inset:3%;width:94%;height:94%;animation:spin 60s linear infinite}
-.ticks2{position:absolute;inset:3%;width:94%;height:94%;animation:spin 24s linear infinite reverse}
-.well{position:absolute;inset:11%;border-radius:50%;background:var(--well);box-shadow:var(--press);padding:4.5%}
-.photo{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden}
-.photo img{width:100%;height:100%;object-fit:cover;display:block;filter:grayscale(.92) contrast(1.08) brightness(.86);transition:filter .8s}
-.photo::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(227,176,75,.18),transparent 60%),linear-gradient(180deg,transparent 55%,rgba(14,15,17,.55));mix-blend-mode:normal;pointer-events:none}
-.lens:hover .photo img{filter:grayscale(0) contrast(1) brightness(.95)}
-.overlay{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.overlay .pl{stroke:var(--gold);stroke-width:.4;stroke-dasharray:1.4 1.6;opacity:.8}
-.overlay circle{fill:var(--gold)}
-.overlay .ring{fill:none;stroke:var(--gold);stroke-width:.25;opacity:.6}
-.readout{position:absolute;padding:8px 13px;border-radius:14px;background:rgba(28,30,34,.92);box-shadow:var(--raise-sm);color:var(--mute);white-space:nowrap;transform:translateZ(40px)}
-.readout b{color:var(--gold);font-weight:500}
-.r1{top:6%;right:-4%}.r2{bottom:12%;left:-8%}.r3{bottom:-2%;right:8%}
-@media (max-width:520px){.r1{right:0}.r2{left:0}.r3{right:4%}}
-
-/* ---------- sections ---------- */
-section{position:relative;scroll-margin-top:90px}
-.sec{padding-block:clamp(70px,10vw,130px)}
-.head{display:flex;flex-direction:column;gap:14px;margin-bottom:clamp(36px,5vw,60px)}
-.head .mono{color:var(--gold);display:flex;align-items:center;gap:12px}
-.head .mono::before{content:"";width:28px;height:2px;border-radius:2px;background:var(--gold);box-shadow:0 0 10px var(--gold)}
-h2{font-family:var(--display);font-weight:400;font-size:clamp(1.6rem,3.6vw,2.9rem);line-height:1.15;margin:0;max-width:22ch;text-wrap:balance}
-.divider{height:22px;margin-inline:var(--gutter);position:relative}
-.divider::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;border-radius:2px;box-shadow:inset 1px 1px 2px var(--lo),inset -1px -1px 2px var(--hi)}
-.divider::after{content:"";position:absolute;left:50%;top:4px;width:70px;height:14px;transform:translateX(-50%);background:var(--base);
-  clip-path:polygon(0 50%,14% 50%,22% 0,30% 40%,70% 40%,78% 0,86% 50%,100% 50%,86% 100%,14% 100%);box-shadow:none;
-  background-image:linear-gradient(var(--gold),var(--gold));background-size:100% 2px;background-repeat:no-repeat;background-position:0 50%;opacity:.7}
-
-/* profile */
-.profile{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:start}
-@media (max-width:860px){.profile{grid-template-columns:1fr}}
-.bio p{margin:0 0 1.1em;max-width:60ch;color:var(--mute)}
-.bio .big{font-size:clamp(1.3rem,2vw,1.7rem);line-height:1.4;color:var(--ink);font-weight:300;text-wrap:balance}
-.idcard{padding:28px;display:grid;gap:18px}
-.idcard dl{display:grid;grid-template-columns:auto 1fr;gap:12px 20px;margin:0}
-.idcard dt{color:var(--mute);font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;padding-top:.3em}
-.idcard dd{margin:0;font-weight:500}
-.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.stat{padding:18px 12px;text-align:center;border-radius:20px}
-.stat b{display:block;font-family:var(--display);font-size:clamp(1.5rem,2.6vw,2.1rem);font-weight:400;color:var(--gold);font-variant-numeric:tabular-nums}
-.stat span{display:block;color:var(--mute);font-size:.62rem;margin-top:6px;line-height:1.4}
-
-/* projects */
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:clamp(22px,3vw,36px)}
-.card{padding:22px;display:flex;flex-direction:column;gap:16px;transition:box-shadow .3s,transform .3s;min-width:0}
-.card:hover{transform:translateY(-4px)}
-.card .vis{aspect-ratio:16/10;max-width:100%;border-radius:18px;overflow:hidden;background:var(--well);box-shadow:var(--press)}
-.card .vis canvas{width:100%;height:100%;display:block}
-.card .vis.phone{display:grid;place-items:start center;padding-top:7%;position:relative}
-.card .vis.phone::after{content:"";position:absolute;inset:auto 0 0;height:30%;background:linear-gradient(transparent,var(--well));pointer-events:none}
-.card .vis.phone img{width:52%;max-width:100%;border-radius:16px 16px 0 0;border:5px solid #0b0c0e;border-bottom:0;box-shadow:0 20px 40px -10px rgba(0,0,0,.7);transition:transform .6s cubic-bezier(.2,.8,.2,1)}
-.card:hover .vis.phone img{transform:translateY(-14%)}
-.card.feature{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,3vw,40px);align-items:center;padding:clamp(22px,3vw,34px)}
-.card.feature .vis{order:2;aspect-ratio:16/9}
-.card.feature .body{display:flex;flex-direction:column;gap:16px;min-width:0}
-.card.feature h3{font-size:clamp(1.4rem,2.4vw,2rem)}
-@media (max-width:820px){.card.feature{grid-template-columns:1fr}.card.feature .vis{order:0}}
-.card .vis.logo img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.9)}
-.qr{display:grid;justify-items:center;gap:10px;padding:18px;border-radius:24px}
-.qr img{width:150px;height:150px;border-radius:12px;display:block}
-.qr span{color:var(--mute)}
-.card .top{display:flex;justify-content:space-between;align-items:center;gap:10px;color:var(--mute)}
-.pill{padding:5px 11px;border-radius:20px;font-family:var(--mono);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;box-shadow:var(--press);background:var(--well)}
-.pill.live{color:var(--gold)}
-.pill.wip{color:var(--mute)}
-.card h3{font-family:var(--display);font-weight:400;font-size:1.25rem;margin:0;line-height:1.25}
-.card p{margin:0;color:var(--mute);font-size:.95em}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
-.tags span{font-family:var(--mono);font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;color:var(--ink);
-  background:var(--base);box-shadow:var(--raise-sm);clip-path:polygon(6px 0,100% 0,100% calc(100% - 6px),calc(100% - 6px) 100%,0 100%,0 6px);border-radius:0;
-  box-shadow:inset 0 0 0 1px var(--line)}
-.card .more{color:var(--gold);text-decoration:none;font-weight:600;font-size:.9rem;display:inline-flex;gap:.4rem;align-items:center}
-.card .more:hover{text-decoration:underline}
-
-/* project chapters: sticky, scroll-driven stories */
-.chapter{position:relative;height:230vh}
-.stick{position:sticky;top:calc(84px + env(safe-area-inset-top,0px));height:calc(100vh - 104px);display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(28px,4vw,64px);align-items:center}
-.ch-text{display:flex;flex-direction:column;gap:14px;min-width:0}
-.ch-text .kicker{color:var(--gold)}
-.ch-text h3{font-family:var(--display);font-weight:400;font-size:clamp(1.6rem,3vw,2.6rem);line-height:1.1;margin:0}
-.hook{font-size:clamp(1.15rem,1.7vw,1.5rem);line-height:1.35;font-weight:300;margin:0;color:var(--ink);text-wrap:balance}
-.beats{list-style:none;margin:6px 0 4px;padding:0;display:grid;gap:10px}
-.beats li{position:relative;padding:12px 16px 12px 20px;border-radius:16px;color:var(--mute);font-size:.94em;opacity:.45;transition:opacity .5s,background .5s,box-shadow .5s,color .5s}
-.beats li b{display:block;font-family:var(--mono);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--mute);margin-bottom:2px}
-.beats li::before{content:"";position:absolute;left:6px;top:14px;bottom:14px;width:3px;border-radius:3px;background:var(--line);transition:background .5s,box-shadow .5s}
-.beats li.on{opacity:1;color:var(--ink);background:var(--well);box-shadow:var(--press)}
-.beats li.on b{color:var(--gold)}
-.beats li.on::before{background:var(--gold);box-shadow:0 0 10px var(--gold)}
-.ch-text .more{color:var(--gold);text-decoration:none;font-weight:600}
-.ch-text .more:hover{text-decoration:underline}
-.ch-vis{position:relative;padding:14px;border-radius:34px;aspect-ratio:4/3;max-height:100%;max-width:100%;justify-self:center;width:100%}
-.ch-vis canvas{width:100%;height:100%;display:block;border-radius:24px;background:#141619;box-shadow:inset 4px 4px 10px rgba(0,0,0,.6),inset -3px -3px 8px rgba(255,255,255,.03)}
-.ch-bar{position:absolute;left:34px;right:34px;bottom:26px;height:3px;border-radius:3px;background:rgba(236,232,223,.08);overflow:hidden}
-.ch-bar i{display:block;height:100%;width:calc(var(--cp,0) * 100%);background:var(--gold);box-shadow:0 0 8px var(--gold)}
-@media (max-width:900px),(max-height:560px){
-  .chapter{height:auto;padding-block:36px}
-  .stick{position:static;height:auto;grid-template-columns:1fr}
-  .ch-vis{order:-1}
-}
-/* explore meter */
-.explore{position:fixed;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:55;display:flex;align-items:center;gap:12px;padding:8px 16px 8px 8px;border-radius:40px;
-  background:rgba(28,30,34,.92);backdrop-filter:blur(10px);box-shadow:var(--raise-sm);text-decoration:none;color:var(--ink);transition:transform .4s,opacity .4s;max-width:calc(100vw - 32px)}
-.explore svg{width:44px;height:44px;flex:none;transform:rotate(-90deg)}
-.explore .ring-bg{fill:none;stroke:var(--well);stroke-width:4}
-.explore .ring{fill:none;stroke:var(--gold);stroke-width:4;stroke-linecap:round;stroke-dasharray:113;stroke-dashoffset:calc(113 - 113 * var(--ex,0));transition:stroke-dashoffset .6s;filter:drop-shadow(0 0 4px rgba(227,176,75,.6))}
-.explore .ex-t{display:flex;flex-direction:column;line-height:1.25;min-width:0}
-.explore .ex-t small{font-family:var(--mono);font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-.explore .ex-t span{font-weight:600;font-size:.88rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.explore.done{box-shadow:var(--raise-sm),0 0 0 1px rgba(227,176,75,.5),0 0 24px rgba(227,176,75,.25)}
-.explore.hide{opacity:0;transform:translateY(20px);pointer-events:none}
-.explore .pct{position:absolute;left:8px;width:44px;text-align:center;font-family:var(--mono);font-size:.66rem;color:var(--gold)}
-
-@media (max-width:600px){.explore .ex-t small{display:none}.explore{padding:6px 14px 6px 6px}.explore svg{width:38px;height:38px}.explore .pct{width:38px;left:6px;font-size:.6rem}}
-/* 3D particle world */
-#world{position:fixed;inset:0;width:100vw;height:100vh;z-index:0;pointer-events:none;display:block}
-.hero{min-height:min(100svh,980px);display:flex;align-items:center}
-.hero .wrap{width:100%}
-.hero-space{min-height:420px}
-@media (max-width:900px){.hero-space{display:none}.hero{min-height:auto}}
-.hero-text,.ch-text,.bio,.mission-lead{text-shadow:0 2px 18px rgba(14,15,17,.85)}
-.hud{position:fixed;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:55;display:flex;flex-direction:column;gap:2px;padding:12px 18px;border-radius:20px;
-  background:rgba(28,30,34,.78);backdrop-filter:blur(10px);box-shadow:var(--raise-sm);pointer-events:none;max-width:46vw}
-.hud .mono{color:var(--mute);font-size:.58rem}
-.hud b{font-family:var(--display);font-weight:400;font-size:.82rem;color:var(--gold);letter-spacing:.04em}
-.hud .hud-name{font-size:.78rem;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-@media (max-width:600px){.hud{display:none}}
-.avatar{width:120px;height:120px;border-radius:50%;padding:7px;background:var(--well);box-shadow:var(--press);justify-self:start}
-.avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;filter:grayscale(.85) contrast(1.05);transition:filter .6s}
-.idcard:hover .avatar img{filter:none}
-.ch-space{min-height:300px}
-@media (max-width:900px),(max-height:560px){.ch-space{display:none}.chapter{min-height:90vh;display:flex;align-items:center}}
-/* skills */
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:clamp(22px,3vw,32px)}
-.skill{padding:24px 26px;display:grid;gap:10px}
-.skill .row{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
-.skill h4{margin:0;font-family:var(--display);font-weight:400;font-size:1rem}
-.skill p{margin:0;color:var(--mute);font-size:.92em}
-.track{position:relative;height:14px;border-radius:10px;background:var(--well);box-shadow:inset 3px 3px 6px var(--lo),inset -3px -3px 6px var(--hi);margin-top:8px}
-.fill{position:absolute;left:3px;top:3px;bottom:3px;width:calc((100% - 6px) * var(--lv));border-radius:8px;background:linear-gradient(90deg,#8a6a2a,var(--gold));box-shadow:0 0 12px rgba(227,176,75,.35)}
-.knob{position:absolute;top:50%;left:calc((100% - 6px) * var(--lv) + 3px);width:24px;height:24px;border-radius:50%;transform:translate(-50%,-50%);background:var(--base);box-shadow:3px 3px 7px var(--lo),-3px -3px 7px var(--hi)}
-.knob::after{content:"";position:absolute;inset:8px;border-radius:50%;background:var(--gold)}
-
-/* mission */
-.mission-lead{font-size:clamp(1.15rem,1.8vw,1.5rem);font-weight:300;line-height:1.45;max-width:48ch;margin:-20px 0 clamp(36px,5vw,56px);color:var(--mute);text-wrap:balance}
-.route{list-style:none;margin:0;padding:0 0 0 clamp(44px,5vw,64px);position:relative;display:grid;gap:22px}
-.route::before{content:"";position:absolute;left:12px;top:10px;bottom:10px;width:8px;border-radius:8px;box-shadow:inset 2px 2px 4px var(--lo),inset -2px -2px 4px var(--hi);background:var(--well)}
-.route::after{content:"";position:absolute;left:14px;top:12px;width:4px;border-radius:4px;height:calc((100% - 24px) * var(--route,1));background:var(--gold);box-shadow:0 0 12px var(--gold)}
-.route li{position:relative;padding:22px 26px;max-width:720px}
-.route li::before{content:"";position:absolute;left:calc(-1 * clamp(44px,5vw,64px) + 4px);top:28px;width:24px;height:24px;border-radius:50%;background:var(--base);box-shadow:3px 3px 7px var(--lo),-3px -3px 7px var(--hi);z-index:1}
-.route li.now::after{content:"";position:absolute;left:calc(-1 * clamp(44px,5vw,64px) + 12px);top:36px;width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold);z-index:2}
-.route .mono{color:var(--gold)}
-.route h4{font-family:var(--display);font-weight:400;font-size:clamp(1.05rem,1.8vw,1.35rem);margin:.4rem 0 .4rem}
-.route p{margin:0;color:var(--mute)}
-
-/* contact */
-.contact{text-align:center}
-.contact h2{margin-inline:auto}
-.contact .sub{color:var(--mute);max-width:46ch;margin:18px auto 44px}
-.power{width:150px;height:150px;border-radius:50%;border:0;cursor:pointer;background:var(--base);box-shadow:var(--raise);display:grid;place-items:center;margin:0 auto;position:relative;transition:box-shadow .35s;color:var(--mute)}
-.power::before{content:"";position:absolute;inset:-14px;border-radius:50%;box-shadow:inset 3px 3px 7px var(--lo),inset -3px -3px 7px var(--hi);z-index:-1}
-.power svg{width:46px;height:46px;transition:color .35s,filter .35s}
-.power:hover{color:var(--ink)}
-.power[aria-expanded="true"]{box-shadow:var(--press);color:var(--gold)}
-.power[aria-expanded="true"] svg{filter:drop-shadow(0 0 10px var(--gold))}
-.power-label{margin-top:26px;color:var(--mute)}
-.reveal{margin-top:40px;display:grid;gap:22px;justify-items:center}
-.reveal .links{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
-.copyrow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center;padding:12px 12px 12px 22px;border-radius:40px}
-.copyrow code{font-family:var(--mono);font-size:clamp(.78rem,2vw,.95rem);color:var(--gold);word-break:break-all;user-select:all}
-.copyrow button{font:inherit;font-size:.8rem;font-weight:600;cursor:pointer;border:0;color:var(--ink);background:var(--base);box-shadow:var(--raise-sm);padding:9px 16px;border-radius:30px}
-.copyrow button:active{box-shadow:var(--press)}
-footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding-block:30px 40px;color:var(--mute)}
 
 @media (prefers-reduced-motion:reduce){
   .boot{display:none}
-  .ticks,.ticks2,.chip .dot{animation:none}
   html{scroll-behavior:auto}
+  .grain,.glide::after,.glide .g-hint i,.lens .orbit,.lens .orbit .lg > *,.lens .frame::after,.lens .scanline,.eye .lid,.eye .iris,.eye .ripple,.namecard .dot{animation:none}
+  .prologue{height:auto}.prologue .stick{position:relative;height:auto;padding-block:120px}.prologue .say .w{opacity:1}
 }
 </style>
 </head>
 <body>
 
-
 <div class="boot" id="boot" aria-hidden="true">
   <div class="core">
     <div class="spin"></div>
-    <svg viewBox="0 0 208 208"><defs><linearGradient id="bootGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3b04b" stop-opacity=".2"/><stop offset="1" stop-color="#f3d38a"/></linearGradient></defs><circle class="arc" cx="104" cy="104" r="97"/></svg>
+    <svg viewBox="0 0 198 198"><defs><linearGradient id="bootGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3b04b" stop-opacity=".2"/><stop offset="1" stop-color="#f3d38a"/></linearGradient></defs><circle class="arc" cx="99" cy="99" r="92"/></svg>
     <span class="mono-mark">SJ</span>
   </div>
-  <div class="hello">HELLO</div>
+  <div class="hello">UNSEEN <b>TO</b> UNSTOPPABLE</div>
   <div class="skip mono">Tap to skip</div>
 </div>
-<div class="progress"></div>
-<canvas id="world" aria-hidden="true"></canvas>
-<div class="hud" aria-hidden="true"><span class="mono">Now forming</span><b id="hudForm">Human form</b><span id="hudName" class="hud-name">Movement is medicine</span></div>
-<a class="explore" id="explore" href="#profile" aria-label="Profile explored, go to the next section"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="ring-bg" cx="22" cy="22" r="18"/><circle class="ring" cx="22" cy="22" r="18"/></svg><span class="pct">0%</span><span class="ex-t"><small>0% of profile seen</small><span>Next: Profile ↓</span></span></a>
+<div class="weave" aria-hidden="true"></div>
+<div class="glow" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"></div>
 
-<nav>
+<nav aria-label="Main">
   <div class="wrap">
-    <a href="#top" class="mark" aria-label="Back to top">S</a>
+    <a href="#top" class="mark" aria-label="Back to top"><img src="img/mp-mark.png" alt="" width="28" height="28"></a>
     <ul class="navbar">
-      <li><a href="#profile">Profile</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#mission">Mission</a></li>
-      <li><a href="#skills">Skills</a></li>
+      <li><a href="#prologue" class="opt">Story</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#inclusive">Inclusive.Si</a></li>
+      <li><a href="#road" class="opt">Road ahead</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
 </nav>
 
+<div class="thread" id="thread" aria-label="Story acts">
+  <a href="#act1" data-t="The patient">I</a><i></i>
+  <a href="#act2" data-t="The clinic">II</a><i></i>
+  <a href="#act3" data-t="The student">III</a><i></i>
+  <a href="#act4" data-t="The athlete">IV</a><i></i>
+  <a href="#inclusive" data-t="Everyone">V</a>
+</div>
+
+<a class="explore hide" id="explore" href="#prologue" aria-label="Story explored, go to the next part"><svg viewBox="0 0 44 44" aria-hidden="true"><circle class="ring-bg" cx="22" cy="22" r="18"/><circle class="ring" cx="22" cy="22" r="18"/></svg><span class="pct">0%</span><span class="ex-t"><small>0% of the story seen</small><span>Next: Prologue ↓</span></span></a>
+
 <main id="top">
-  <header class="hero" id="hero" data-cp="Intro">
-    <div class="wrap">
-      <div class="hero-text">
-        <div class="chips">
-          <span class="chip mono"><span class="dot"></span>Open to collaboration</span>
-          <span class="chip mono">MotionPlus Physio</span>
-        </div>
-        <h1 aria-label="Dr Syson Jose S, PT"><span class="line"><span>Dr Syson</span></span><span class="line"><span>Jose S<span class="suffix">PT</span></span></span></h1>
-        <p class="lede">Physiotherapist by training, builder by choice. I make <b>the digital tools physiotherapy has been missing</b>, from phone-based assessments to free learning for every student.</p>
-        <div class="ctas">
-          <a class="btn primary" href="#projects">Explore 7 chapters</a>
-          <a class="btn" href="#mission">The mission</a>
-        </div>
-        <div class="scan-line mono"><span id="scan"></span></div>
+
+<!-- ================= HERO ================= -->
+<header class="hero" id="hero" data-cp="Intro">
+  <div class="wrap">
+    <div class="hero-text">
+      <div class="brandrow">
+        <img class="mp" src="img/mp-logo.png" alt="MotionPlus Physio" width="193" height="30">
+        <span class="sep" aria-hidden="true"></span>
+        <span class="isi-brand"><svg viewBox="0 0 200 120" aria-hidden="true"><path d="M10 60 Q100 -10 190 60 Q100 130 10 60Z" fill="none" stroke="#efe9dd" stroke-width="12" stroke-linejoin="round"/><circle cx="100" cy="60" r="26" fill="none" stroke="#efe9dd" stroke-width="8" stroke-dasharray="30 11"/><circle cx="100" cy="60" r="11" fill="#7b7bff"/></svg><span>Inclusive<b>.Si</b></span></span>
       </div>
-      <div class="hero-space" aria-hidden="true"></div>
-    </div>
-  </header>
-
-  <div class="divider" aria-hidden="true"></div>
-
-  <section id="profile" class="sec" data-cp="Profile">
-    <div class="wrap">
-      <div class="head"><span class="mono">Profile</span><h2>A clinician who started building his own tools</h2></div>
-      <div class="profile">
-        <div class="bio">
-          <p class="big">I got tired of paper forms, guesswork and expensive textbooks, so I started building the tools myself.</p>
-          <p>In the clinic I assess, treat and rehabilitate. Outside it I design apps that let any therapist run standardised assessments on a phone, read posture from a photo, and write clear reports in minutes instead of hours.</p>
-          <p>Everything I build follows three rules: it works on a cheap phone, it keeps patient data on the device, and it is free for students who can't afford coaching.</p>
-        </div>
-        <div class="raised idcard notch">
-          <div class="avatar"><img src="syson.jpg" alt="Portrait of Dr Syson Jose S in round sunglasses and a black blazer" width="720" height="720"></div>
-          <dl>
-            <dt>Name</dt><dd>Dr Syson Jose S, PT</dd>
-            <dt>Role</dt><dd>Physiotherapist</dd>
-            <dt>Unit</dt><dd>MotionPlus Physio</dd>
-            <dt>Builds</dt><dd>Open-source rehab tools</dd>
-          </dl>
-          <div class="stats">
-            <div class="stat pressed"><b data-count="39">39</b><span class="mono">Assessments built</span></div>
-            <div class="stat pressed"><b data-count="12">12</b><span class="mono">Languages</span></div>
-            <div class="stat pressed"><b data-count="7">7</b><span class="mono">Projects</span></div>
-          </div>
-        </div>
+      <h1 aria-label="By day, I heal. By night, I build."><span class="line"><span>By day,</span></span><span class="line"><span>I heal.</span></span><span class="line"><span>By <em>night</em>,</span></span><span class="line"><span>I build.</span></span></h1>
+      <p class="lede">I'm <b>Dr Syson Jose S, PT</b>, a physiotherapist and the founder of <b>Inclusive.Si</b> at MotionPlus Physio. When the clinic lights go off, I build the tools my patients, colleagues and students have been waiting for.</p>
+      <div class="ctas">
+        <a class="btn primary" href="#prologue">Begin the story</a>
+        <a class="btn" href="#contact">Light the signal</a>
       </div>
+      <div class="namecard mono"><span class="dot"></span><span><b>14 products</b> · 5 acts · one mission</span><a class="li-link" href="https://www.linkedin.com/in/syson-jose-s-269458134" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>LinkedIn</a></div>
     </div>
-  </section>
-
-  <section id="projects" class="sec" style="padding-top:0" data-cp="Projects">
-    <div class="wrap">
-      <div class="head"><span class="mono">Projects · 7 chapters</span><h2>Seven tools, one patient journey</h2></div>
-      <p class="mission-lead" style="margin-top:-20px">Every product here began with a real person who was being let down: a patient searching alone, a therapist buried in paperwork, a student without coaching. Scroll through each chapter to see the problem, the tool, and what changes.</p>
-    </div>
-    <div class="chapters">
-      <article class="chapter" id="ch-find" data-art="find" data-name="FindPhysio" data-cp="FindPhysio">
-        <div class="stick wrap">
-          <div class="ch-text">
-            <span class="mono kicker">Chapter 01 · The ecosystem</span>
-            <h3>FindPhysio</h3>
-            <p class="hook">Nobody should have to search alone when they're in pain.</p>
-            <ol class="beats">
-              <li><b>The problem</b>Someone wakes up with back pain and doesn't know which physiotherapist to trust.</li>
-              <li><b>What it does</b>FindPhysio connects them to physiotherapists near them, and every clinic in the network runs on the MotionPlus tools.</li>
-              <li><b>The result</b>One front door to assessment, treatment, home exercise and learning.</li>
-            </ol>
-            <a class="more" href="https://www.findphysio.org" target="_blank" rel="noopener">Visit findphysio.org →</a>
-          </div>
-          <div class="ch-space" aria-hidden="true"></div>
-        </div>
-      </article>
-      <article class="chapter" id="ch-oleveo" data-art="oleveo" data-name="Oleveo" data-cp="Oleveo">
-        <div class="stick wrap">
-          <div class="ch-text">
-            <span class="mono kicker">Chapter 02 · Clinic operations</span>
-            <h3>Oleveo</h3>
-            <p class="hook">Give therapists their hands back.</p>
-            <ol class="beats">
-              <li><b>The problem</b>Hours disappear into registers, bills, schedules and follow-up calls.</li>
-              <li><b>What it does</b>A practice management system made only for physiotherapy and rehabilitation centres, with portals for admins, therapists and every patient.</li>
-              <li><b>The result</b>Less time on admin, more time with hands on patients.</li>
-            </ol>
-            <a class="more" href="#contact">Ask for a demo →</a>
-          </div>
-          <div class="ch-space" aria-hidden="true"></div>
-        </div>
-      </article>
-      <article class="chapter" id="ch-ctrl" data-art="ctrl" data-name="Ctrl+Move" data-cp="Ctrl+Move">
-        <div class="stick wrap">
-          <div class="ch-text">
-            <span class="mono kicker">Chapter 03 · Patient engagement</span>
-            <h3>Ctrl+Move</h3>
-            <p class="hook">Recovery is hard. Staying motivated is harder.</p>
-            <ol class="beats">
-              <li><b>The problem</b>Many patients drop their home exercises as soon as the pain eases a little.</li>
-              <li><b>What it does</b>A health infotainment app that turns rehab into play: pain maps, Pain Bingo, a 60-second body scan and muscle challenges.</li>
-              <li><b>The result</b>Pain cools down, streaks grow, and patients keep coming back.</li>
-            </ol>
-            <a class="more" href="#contact">Ask for a demo →</a>
-          </div>
-          <div class="ch-space" aria-hidden="true"></div>
-        </div>
-      </article>
-      <article class="chapter" id="ch-assess" data-art="assess" data-name="MotionPlus Assess" data-cp="MotionPlus Assess">
-        <div class="stick wrap">
-          <div class="ch-text">
-            <span class="mono kicker">Chapter 04 · Clinical assessment</span>
-            <h3>MotionPlus Assess</h3>
-            <p class="hook">Make every assessment worth $100.</p>
-            <ol class="beats">
-              <li><b>The problem</b>Paper assessment forms get filed and forgotten, and progress stays a matter of opinion.</li>
-              <li><b>What it does</b>39 standard tests across physio, OT, neuro, speech and paediatrics that score themselves, flag risk and track meaningful change.</li>
-              <li><b>The result</b>A branded, AI-written report the patient can actually understand.</li>
-            </ol>
-            <a class="more" href="https://github.com/josesyson-physio/Motion-Plus-Asses" target="_blank" rel="noopener">View on GitHub →</a>
-          </div>
-          <div class="ch-space" aria-hidden="true"></div>
-        </div>
-      </article>
-      <article class="chapter" id="ch-posture" data-art="posture" data-name="Posture Analysis" data-cp="Posture Analysis">
-        <div class="stick wrap">
-          <div class="ch-text">
-            <span class="mono kicker">Chapter 05 · Movement analysis</span>
-            <h3>Posture Analysis</h3>
-            <p class="hook">A posture lab in your pocket.</p>
-            <ol class="beats">
-              <li><b>The problem</b>Posture labs need expensive equipment that most clinics can't afford.</li>
-              <li><b>What it does</b>Take a photo. On-device AI finds the body landmarks, draws the plumb line and measures every deviation.</li>
-              <li><b>The result</b>A clear, colour-coded posture report, and the photo never leaves the phone.</li>
-            </ol>
-            <a class="more" href="https://josesyson-physio.github.io/Motion-Plus-Asses/posture/" target="_blank" rel="noopener">Run a posture scan →</a>
-          </div>
-          <div class="ch-space" aria-hidden="true"></div>
-        </div>
-      </article>
-      <article class="chapter" id="ch-learn" data-art="learn" data-name="Learn Anywhere" data-cp="Learn Anywhere">
-        <div class="stick wrap">
-          <div class="ch-text">
-            <span class="mono kicker">Chapter 06 · Education</span>
-            <h3>Learn Anywhere</h3>
-            <p class="hook">Talent shouldn't depend on a coaching fee or a phone signal.</p>
-            <ol class="beats">
-              <li><b>The problem</b>Many physiotherapy students can't afford coaching, and the network drops just when they sit down to study.</li>
-              <li><b>What it does</b>Exam-ready answers sized to the marks, with evidence tables, mnemonics, viva questions and MCQs, for BPT to MPT.</li>
-              <li><b>The result</b>Free, offline, and in the student's own language.</li>
-            </ol>
-            <a class="more" href="https://github.com/josesyson-physio/learn-anywhere" target="_blank" rel="noopener">View on GitHub →</a>
-          </div>
-          <div class="ch-space" aria-hidden="true"></div>
-        </div>
-      </article>
-      <article class="chapter" id="ch-inclusive" data-art="inclusive" data-name="Inclusive.si" data-cp="Inclusive.si">
-        <div class="stick wrap">
-          <div class="ch-text">
-            <span class="mono kicker">Chapter 07 · Inclusive Super Intelligence</span>
-            <h3>Inclusive.si</h3>
-            <p class="hook">Intelligence that sees everyone.</p>
-            <ol class="beats">
-              <li><b>The problem</b>Technology keeps leaving out people who are disabled, not only physically but financially, socially and by lack of resources.</li>
-              <li><b>What it does</b>Inclusive.si is building super intelligence from India by pairing human power with technology.</li>
-              <li><b>The result</b>Products that are inclusive and safe by design.</li>
-            </ol>
-            <a class="more" href="#contact">Join the mission →</a>
-          </div>
-          <div class="ch-space" aria-hidden="true"></div>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section id="mission" class="sec" data-cp="Mission">
-    <div class="wrap">
-      <div class="head"><span class="mono">Mission</span><h2>Taking physiotherapy to the next level</h2></div>
-      <p class="mission-lead">Physiotherapy changes lives, but too much of it still runs on paper, memory and access to expensive books. The plan is to give every therapist and every student the tools that bigger professions take for granted.</p>
-      <ol class="route">
-        <li class="raised now"><span class="mono">Phase 1 · Now</span><h4>Measure everything</h4><p>Standardised assessments on any phone, scored instantly, so progress is shown with numbers instead of impressions.</p></li>
-        <li class="raised now"><span class="mono">Phase 2 · Now</span><h4>See movement</h4><p>Computer vision that reads posture today, and gait and range of motion next, all on the device.</p></li>
-        <li class="raised"><span class="mono">Phase 3 · Building</span><h4>Teach without walls</h4><p>A free, offline library in a student's own language, so no one fails an exam because they couldn't afford coaching.</p></li>
-        <li class="raised"><span class="mono">Phase 4 · Building</span><h4>Connect the clinic and the home</h4><p>One ecosystem linking assessment, treatment plans and home exercise, so care continues after the patient walks out.</p></li>
-        <li class="raised"><span class="mono">Phase 5 · Horizon</span><h4>Lead with evidence</h4><p>Pooled, privacy-safe outcome data that lets physiotherapists prove what works and take their place at the centre of rehabilitation.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section id="skills" class="sec" style="padding-top:0" data-cp="Skills">
-    <div class="wrap">
-      <div class="head"><span class="mono">Skills</span><h2>What I bring to a case</h2></div>
-      <div class="skills">
-        <div class="skill raised"><div class="row"><h4>Clinical assessment</h4><span class="mono gold">10/10</span></div><p>Balance, gait, ROM, MMT, functional and outcome measures, read against MCIDs.</p><div class="track" style="--lv:1"><div class="fill"></div><div class="knob"></div></div></div>
-        <div class="skill raised"><div class="row"><h4>Rehabilitation</h4><span class="mono gold">9/10</span></div><p>Musculoskeletal, neurological and paediatric rehab, from plan to progress report.</p><div class="track" style="--lv:.9"><div class="fill"></div><div class="knob"></div></div></div>
-        <div class="skill raised"><div class="row"><h4>Posture &amp; movement</h4><span class="mono gold">9/10</span></div><p>Kendall plumb-line analysis, corrective exercise, movement screening.</p><div class="track" style="--lv:.9"><div class="fill"></div><div class="knob"></div></div></div>
-        <div class="skill raised"><div class="row"><h4>Digital health</h4><span class="mono gold">8/10</span></div><p>Apps clinicians actually use: offline, private, phone-first.</p><div class="track" style="--lv:.8"><div class="fill"></div><div class="knob"></div></div></div>
-        <div class="skill raised"><div class="row"><h4>AI &amp; vision</h4><span class="mono gold">7/10</span></div><p>AI-drafted reports and on-device pose detection with MediaPipe.</p><div class="track" style="--lv:.7"><div class="fill"></div><div class="knob"></div></div></div>
-        <div class="skill raised"><div class="row"><h4>Teaching</h4><span class="mono gold">8/10</span></div><p>Evidence turned into exam-ready answers, mnemonics and flowcharts.</p><div class="track" style="--lv:.8"><div class="fill"></div><div class="knob"></div></div></div>
+    <div class="lens" aria-hidden="false">
+      <div class="orbit" aria-hidden="true">
+        <span class="lg" style="--a:0deg"><img src="img/mp-mark.png" alt=""></span>
+        <span class="lg" style="--a:40deg"><img src="img/logo-ctrlmove.svg" alt=""></span>
+        <span class="lg" style="--a:80deg"><img src="img/logo-rx.png" alt=""></span>
+        <span class="lg" style="--a:120deg"><img src="img/logo-learn.png" alt=""></span>
+        <span class="lg" style="--a:160deg"><img src="img/logo-anatomyrun.png" alt=""></span>
+        <span class="lg" style="--a:200deg"><img src="img/logo-sportgram.png" alt=""></span>
+        <span class="lg" style="--a:240deg"><img src="img/logo-gamedu.svg" alt=""></span>
+        <span class="lg" style="--a:280deg"><svg viewBox="0 0 64 64"><rect width="64" height="64" fill="#5d8a75"/><path d="M20 44c0-14 10-24 26-26-1 16-11 26-26 26zm0 0 14-14" fill="#fff" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span>
+        <span class="lg" style="--a:320deg"><svg viewBox="0 0 64 64"><rect width="64" height="64" fill="#f4f4fb"/><path d="M8 32 Q32 12 56 32 Q32 52 8 32Z" fill="none" stroke="#14141f" stroke-width="4"/><circle cx="32" cy="32" r="8" fill="none" stroke="#14141f" stroke-width="3" stroke-dasharray="9 3.5"/><circle cx="32" cy="32" r="3.6" fill="#5b5bff"/></svg></span>
       </div>
+      <div class="frame notch">
+        <div class="photo"><img src="syson.jpg" alt="Dr Syson Jose S in round sunglasses and a black blazer" width="720" height="720"><div class="scanline"></div></div>
+      </div>
+      <div class="tag"><span class="mono">Founder</span><b>Inclusive.Si</b></div>
     </div>
-  </section>
+  </div>
+</header>
 
-  <section id="contact" class="sec contact" data-cp="Contact">
+<div class="wrap">
+  <div class="stats">
+    <div class="stat raised"><b data-count="14">14</b><span class="mono">Products built</span></div>
+    <div class="stat raised"><b data-count="39">39</b><span class="mono">Clinical assessments</span></div>
+    <div class="stat raised"><b data-count="181">181</b><span class="mono">Exercises dosed</span></div>
+    <div class="stat raised"><b data-count="22">22</b><span class="mono">Game levels of anatomy</span></div>
+  </div>
+</div>
+
+<!-- ================= PROLOGUE ================= -->
+<section class="prologue" id="prologue" data-cp="Prologue" aria-label="Prologue">
+  <div class="stick">
+    <div class="bg" aria-hidden="true"></div>
+    <span class="kicker mono">Prologue · After hours</span>
+    <p class="say" id="say">Every clinic has a moment after the last patient leaves. The lights go off. The questions stay. Why does a patient in pain still search alone? Why is the assessment still on paper? Why can't a student afford the book? I stopped waiting for someone else to answer.</p>
+  </div>
+</section>
+
+<!-- ================= ECOSYSTEM ================= -->
+<section class="eco wrap" id="work" data-cp="The work">
+  <div class="sec-head">
+    <span class="mono">The work at a glance</span>
+    <h2>Fourteen answers, built one night at a time</h2>
+    <p>Each product began with a real person we met in our clinics. Together they follow one journey: from the patient searching for help, to the clinic that treats them, the student who will treat them next, and the athlete who wants to never get hurt.</p>
+  </div>
+  <div class="map">
+    <a href="#find"><span class="act-n">I</span><span class="mt"><img src="img/mp-mark.png" alt=""></span><b>FindPhysio</b><small>Find the right physio, near you</small></a>
+    <a href="#ctrl"><span class="act-n">I</span><span class="mt"><img src="img/logo-ctrlmove.svg" alt=""></span><b>Ctrl+Move</b><small>Physio in your pocket</small></a>
+    <a href="#oleveo"><span class="act-n">II</span><span class="mt"><svg viewBox="0 0 64 64"><rect width="64" height="64" fill="#5d8a75"/><path d="M20 44c0-14 10-24 26-26-1 16-11 26-26 26zm0 0 14-14" fill="#fff" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span><b>Oleveo</b><small>Practice management for rehab</small></a>
+    <a href="#assess"><span class="act-n">II</span><span class="mt"><img src="img/mp-mark.png" alt=""></span><b>MotionPlus Pro</b><small>Assess, posture, gait, goniometer</small></a>
+    <a href="#rx"><span class="act-n">II</span><span class="mt"><img src="img/logo-rx.png" alt=""></span><b>Exercise Prescriptor</b><small>Evidence-based plans in minutes</small></a>
+    <a href="#learn"><span class="act-n">III</span><span class="mt"><img src="img/logo-learn.png" alt=""></span><b>Learn Anywhere</b><small>Free, offline exam answers</small></a>
+    <a href="#play"><span class="act-n">III</span><span class="mt"><img src="img/logo-gamedu.svg" alt=""></span><b>Gamified Edu</b><small>Learn it. Play it. Master it.</small></a>
+    <a href="#play"><span class="act-n">III</span><span class="mt"><img src="img/logo-anatomyrun.png" alt=""></span><b>Anatomy Run</b><small>22 levels of clinical clues</small></a>
+    <a href="#rush"><span class="act-n">III</span><span class="mt"><img src="img/mp-mark.png" alt=""></span><b>Rehab Rush 3D</b><small>A town laid out as a body</small></a>
+    <a href="#atlas"><span class="act-n">III</span><span class="mt"><img src="img/mp-mark.png" alt=""></span><b>Sprint Atlas</b><small>Scan a page, watch it move</small></a>
+    <a href="#sportgram"><span class="act-n">IV</span><span class="mt"><img src="img/logo-sportgram.png" alt=""></span><b>Sportgram</b><small>Lab-grade tests, village budget</small></a>
+    <a href="#sprint"><span class="act-n">IV</span><span class="mt"><img src="img/mp-mark.png" alt=""></span><b>SPRINTIQ</b><small>Sprint analysis from one camera</small></a>
+    <a href="#cricket"><span class="act-n">IV</span><span class="mt"><img src="img/mp-mark.png" alt=""></span><b>Cricket Copilot</b><small>One profile per player</small></a>
+    <a href="#posture"><span class="act-n">II</span><span class="mt"><img src="img/mp-mark.png" alt=""></span><b>Posture Analysis</b><small>A posture lab in a photo</small></a>
+    <a href="#inclusive"><span class="act-n">V</span><span class="mt"><svg viewBox="0 0 64 64"><rect width="64" height="64" fill="#f4f4fb"/><path d="M8 32 Q32 12 56 32 Q32 52 8 32Z" fill="none" stroke="#14141f" stroke-width="4"/><circle cx="32" cy="32" r="8" fill="none" stroke="#14141f" stroke-width="3" stroke-dasharray="9 3.5"/><circle cx="32" cy="32" r="3.6" fill="#5b5bff"/></svg></span><b>Inclusive.Si</b><small>The mission behind it all</small></a>
+  </div>
+</section>
+
+<!-- ================= ACT I · THE PATIENT ================= -->
+<section class="act" id="act1" data-cp="Act I · The patient">
+  <div class="act-open" style="--pos:60% 30%">
+    <div class="bg" aria-hidden="true"><img src="img/anat-anterior.webp" alt="" loading="lazy"></div>
     <div class="wrap">
-      <div class="head" style="align-items:center"><span class="mono">Contact</span><h2>Power up a collaboration</h2></div>
-      <p class="sub">Clinic, university, startup or fellow therapist? Press the button and let's build the next level of physiotherapy together.</p>
-      <button class="power" id="power" type="button" aria-expanded="false" aria-controls="reveal" aria-label="Show contact links">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 6.8a8 8 0 1 0 11.4 0"/></svg>
-      </button>
-      <div class="power-label mono" id="powerLabel">Press to connect</div>
-      <div class="reveal" id="reveal" hidden>
-        <div class="qr raised"><img src="whatsapp-qr.png" alt="WhatsApp QR code for Dr Syson Jose" width="150" height="150"><span class="mono">Scan to chat on WhatsApp</span></div>
-        <div class="copyrow pressed"><code id="li">linkedin.com/in/syson-jose-s-269458134</code><button id="copyBtn" type="button">Copy</button></div>
-        <div class="links">
-          <a class="btn primary" href="https://wa.me/qr/SIRYCSVVYMUAI1" target="_blank" rel="noopener">WhatsApp</a>
-          <a class="btn" href="https://www.linkedin.com/in/syson-jose-s-269458134" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn" href="https://www.findphysio.org" target="_blank" rel="noopener">FindPhysio</a>
-          <a class="btn" href="https://github.com/josesyson-physio" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn" href="https://josesyson-physio.github.io/Motion-Plus-Asses/posture/" target="_blank" rel="noopener">Try a posture scan</a>
+      <span class="chip mono">Act I · The patient</span>
+      <span class="numeral" aria-hidden="true">I</span>
+      <h2>It starts with pain</h2>
+      <p class="lead">Someone wakes up with a stiff back. They don't know who to trust, and by the time it hurts enough to book, it has been building for months.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <article class="case" id="find">
+      <div class="visual"><div class="halo"></div>
+        <div class="art raised tilt">
+          <svg viewBox="0 0 300 300" aria-hidden="true">
+            <defs><radialGradient id="pinG" cx=".4" cy=".35"><stop offset="0" stop-color="#f6d88f"/><stop offset="1" stop-color="#b8862c"/></radialGradient></defs>
+            <g stroke="rgba(239,233,221,.08)" fill="none">
+              <path d="M0 80h300M0 150h300M0 220h300M70 0v300M150 0v300M230 0v300"/><path d="M0 260 C80 200 120 240 300 120" stroke="rgba(239,233,221,.12)" stroke-width="6"/>
+            </g>
+            <g class="ping"><circle cx="150" cy="150" r="20" fill="none" stroke="#e3b04b" opacity=".6"><animate attributeName="r" from="20" to="140" dur="3s" repeatCount="indefinite"/><animate attributeName="opacity" from=".6" to="0" dur="3s" repeatCount="indefinite"/></circle>
+            <circle cx="150" cy="150" r="20" fill="none" stroke="#e3b04b" opacity=".6"><animate attributeName="r" from="20" to="140" dur="3s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" from=".6" to="0" dur="3s" begin="1.5s" repeatCount="indefinite"/></circle></g>
+            <g fill="#8f939b"><circle cx="60" cy="70" r="5"/><circle cx="240" cy="95" r="5"/><circle cx="90" cy="230" r="5"/><circle cx="250" cy="215" r="5"/><circle cx="205" cy="60" r="5"/></g>
+            <circle cx="240" cy="95" r="9" fill="none" stroke="#5fd39a" stroke-width="2"><animate attributeName="opacity" values="0;1;1" dur="3s" repeatCount="indefinite"/></circle>
+            <path d="M150 150 C180 140 200 120 240 95" fill="none" stroke="#5fd39a" stroke-width="2.5" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="60" to="0" dur="1.6s" repeatCount="indefinite"/></path>
+            <path d="M150 168c-14-18-24-30-24-44a24 24 0 0 1 48 0c0 14-10 26-24 44z" fill="url(#pinG)"/><circle cx="150" cy="124" r="9" fill="#121316"/>
+            <text x="150" y="285" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="2" fill="#8f939b">MATCHED · 1.2 KM AWAY</text>
+          </svg>
         </div>
       </div>
+      <div class="txt">
+        <div class="who"><span class="logo-tile"><img src="img/mp-mark.png" alt="MotionPlus mark"></span><div><h3>FindPhysio</h3><span class="status mono"><i></i>Live · findphysio.org</span></div></div>
+        <p class="hook">Nobody should have to search alone when they're in pain.</p>
+        <ul class="beats">
+          <li><b>The problem</b><span>A patient in pain doesn't know which physiotherapist to trust, or where to start.</span></li>
+          <li><b>What I built</b><span>The front door of the MotionPlus ecosystem: intelligent matching to the nearest physio, run by the MotionPlus clinical team.</span></li>
+          <li><b>What changes</b><span>One place to begin, which leads into assessment, treatment, home exercise and learning.</span></li>
+        </ul>
+        <a class="btn primary" href="https://www.findphysio.org" target="_blank" rel="noopener">Visit findphysio.org</a>
+      </div>
+    </article>
+
+    <article class="case flip" id="ctrl">
+      <div class="visual"><div class="halo"></div>
+        <div class="trio tilt">
+          <div class="phone"><div class="scr"><img src="img/ctrl-painmap.webp" alt="Ctrl+Move pain map with marked zones" loading="lazy"></div></div>
+          <div class="phone"><div class="scr"><img src="img/ctrl-home.webp" alt="Ctrl+Move home screen with a 67% system status score" loading="lazy"></div></div>
+          <div class="phone"><div class="scr"><img src="img/ctrl-bingo.webp" alt="Ctrl+Move Pain Bingo card" loading="lazy"></div></div>
+        </div>
+      </div>
+      <div class="txt">
+        <div class="who"><span class="logo-tile"><img src="img/logo-ctrlmove.svg" alt="Ctrl+Move logo"></span><div><h3>Ctrl+Move</h3><span class="status mono"><i></i>Live app</span></div></div>
+        <p class="hook">Take control before pain takes it from you.</p>
+        <ul class="beats">
+          <li><b>The problem</b><span>About 1.71 billion people live with a musculoskeletal condition (WHO, 2022). For desk workers it builds quietly, until it limits them.</span></li>
+          <li><b>What I built</b><span>A 60-second Hardware Scan of six body systems, a tap-to-mark pain map, guided routines, a work-block timer, and Pain Bingo with streaks and XP.</span></li>
+          <li><b>What changes</b><span>Care moves earlier, to when a two-minute change still makes a difference. "Match me" suggests the right physio from your own pain log.</span></li>
+        </ul>
+        <div class="metrics"><span><b>60s</b>body scan</span><span><b>6</b>body systems</span><span><b>25</b>bingo squares</span></div>
+        <a class="btn primary" href="https://josesyson-physio.github.io/CTRL-Move/" target="_blank" rel="noopener">Open Ctrl+Move</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<div class="interlude"><p>Finding a physio is only half of the story. <em>Then the clinic has to deliver.</em></p></div>
+
+<!-- ================= ACT II · THE CLINIC ================= -->
+<section class="act" id="act2" data-cp="Act II · The clinic">
+  <div class="act-open" style="--pos:50% 25%">
+    <div class="bg" aria-hidden="true"><img src="img/anat-core_pelvis.webp" alt="" loading="lazy"></div>
+    <div class="wrap">
+      <span class="chip mono">Act II · The clinic</span>
+      <span class="numeral" aria-hidden="true">II</span>
+      <h2>Give therapists their hands back</h2>
+      <p class="lead">Registers, paper forms and guesswork take hours that should belong to patients. So I rebuilt the clinic's toolkit for a phone.</p>
     </div>
-  </section>
+  </div>
+  <div class="wrap">
+    <article class="case" id="oleveo">
+      <div class="visual"><div class="halo"></div>
+        <div class="tilt"><div class="phone"><div class="scr"><img src="img/oleveo-portal.webp" alt="Oleveo sign-in screen with Medical Staff and Client portals" loading="lazy"></div></div></div>
+      </div>
+      <div class="txt">
+        <div class="who"><span class="logo-tile"><svg viewBox="0 0 64 64" role="img" aria-label="Oleveo logo"><rect width="64" height="64" fill="#5d8a75"/><path d="M20 44c0-14 10-24 26-26-1 16-11 26-26 26zm0 0 14-14" fill="#fff" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg></span><div><h3>Oleveo</h3><span class="status mono"><i></i>In clinics</span></div></div>
+        <p class="hook">Less admin. More hands on patients.</p>
+        <ul class="beats">
+          <li><b>The problem</b><span>Generic hospital software doesn't fit how a rehab centre actually works.</span></li>
+          <li><b>What I built</b><span>A practice management system made only for physiotherapy and rehabilitation centres, with a portal for super admins, admins and therapists, and one for every client and patient.</span></li>
+          <li><b>What changes</b><span>Schedules, records and follow-ups in one place, so the day goes to treatment.</span></li>
+        </ul>
+        <a class="btn" href="#contact">Ask for a demo</a>
+      </div>
+    </article>
+
+    <article class="case flip" id="assess">
+      <div class="visual"><div class="halo"></div>
+        <div class="duo tilt">
+          <div class="phone"><div class="scr"><img src="img/assess-home.webp" alt="MotionPlus Pro home: Assess. Track. Report." loading="lazy"></div></div>
+          <div class="phone"><div class="scr"><img src="img/posture-analysis.webp" alt="Posture analysis with front and back body maps and region scores" loading="lazy"></div></div>
+        </div>
+      </div>
+      <div class="txt">
+        <div class="who"><span class="logo-tile"><img src="img/mp-mark.png" alt="MotionPlus mark"></span><div><h3>MotionPlus Pro</h3><span class="status mono"><i></i>Live · Assess + Tools</span></div></div>
+        <p class="hook">Make every assessment worth $100.</p>
+        <ul class="beats">
+          <li><b>The problem</b><span>Paper forms get filed and forgotten, and progress stays a matter of opinion.</span></li>
+          <li><b>What I built</b><span>39 assessments across physio, OT, neuro, speech, behaviour and paediatrics that score themselves, plus posture, gait and a goniometer that reads joint angles from the camera or the phone's tilt.</span></li>
+          <li><b>What changes</b><span>Branded PDF and AI-written reports in minutes. Patients are identified by code, and records stay on the device.</span></li>
+        </ul>
+        <div class="metrics"><span><b>39</b>assessments</span><span><b>3</b>vision tools</span><span><b>0</b>photos uploaded</span></div>
+        <a class="btn primary" href="https://josesyson-physio.github.io/Motion-Plus-Asses/" target="_blank" rel="noopener">Open MotionPlus Pro</a>
+      </div>
+    </article>
+
+    <article class="case" id="posture">
+      <div class="visual"><div class="halo"></div>
+        <div class="art raised tilt">
+          <svg viewBox="0 0 300 300" aria-hidden="true">
+            <line x1="150" y1="20" x2="150" y2="280" stroke="#e3b04b" stroke-dasharray="4 5" opacity=".8"/>
+            <g fill="none" stroke="#cfc9bd" stroke-width="3" stroke-linecap="round">
+              <circle cx="156" cy="52" r="20"/><path d="M155 72v80M118 92h72M118 92l-10 56M190 92l8 56M138 152l-6 60 -2 56M170 152l4 60 2 56M130 152h42"/>
+            </g>
+            <g fill="#e3b04b"><circle cx="156" cy="52" r="5"/><circle cx="118" cy="92" r="5"/><circle cx="190" cy="92" r="5"/><circle cx="130" cy="152" r="5"/><circle cx="172" cy="152" r="5"/><circle cx="132" cy="212" r="5"/><circle cx="174" cy="212" r="5"/></g>
+            <path d="M100 86 L210 98" stroke="#ff6a4d" stroke-width="2"/><text x="214" y="102" font-family="JetBrains Mono,monospace" font-size="10" fill="#ff6a4d">3.2°</text>
+            <path d="M112 148 L190 154" stroke="#5fd39a" stroke-width="2"/><text x="194" y="158" font-family="JetBrains Mono,monospace" font-size="10" fill="#5fd39a">ALIGNED</text>
+            <rect x="0" y="0" width="300" height="3" fill="#f6d88f" opacity=".8"><animate attributeName="y" values="20;280;20" dur="5s" repeatCount="indefinite"/></rect>
+          </svg>
+        </div>
+      </div>
+      <div class="txt">
+        <div class="who"><span class="logo-tile"><img src="img/mp-mark.png" alt="MotionPlus mark"></span><div><h3>Posture Analysis</h3><span class="status mono"><i></i>Live</span></div></div>
+        <p class="hook">A posture lab, from a single photo.</p>
+        <ul class="beats">
+          <li><b>The problem</b><span>Posture labs need equipment most clinics can't afford.</span></li>
+          <li><b>What I built</b><span>Take a photo. On-device pose detection finds the landmarks, drops the plumb line and scores every region, from head and neck to ankles and feet.</span></li>
+          <li><b>What changes</b><span>A clear, colour-coded report, with no expensive equipment, and the photo never leaves the phone.</span></li>
+        </ul>
+        <a class="btn primary" href="https://josesyson-physio.github.io/Motion-Plus-Asses/posture/" target="_blank" rel="noopener">Run a posture scan</a>
+      </div>
+    </article>
+
+    <article class="case flip" id="rx">
+      <div class="visual"><div class="halo"></div>
+        <div class="tilt"><div class="win"><div class="scr"><img src="img/rx-og.webp" alt="Exercise Prescriptor: evidence-based exercise plans in minutes" loading="lazy"></div></div></div>
+      </div>
+      <div class="txt">
+        <div class="who"><span class="logo-tile full"><img src="img/logo-rx.png" alt="Exercise Prescriptor logo"></span><div><h3>Exercise Prescriptor</h3><span class="status mono"><i></i>Live</span></div></div>
+        <p class="hook">Evidence-based exercise plans in minutes. The physio decides.</p>
+        <ul class="beats">
+          <li><b>The problem</b><span>A good home programme weighs dozens of factors, and most get lost in a busy clinic day.</span></li>
+          <li><b>What I built</b><span>Tap through the 23 factors from a 2026 JOSPT Open scoping review, and the engine builds a dosed, explainable plan with sets, reps, holds, pain rules and progressions.</span></li>
+          <li><b>What changes</b><span>Edit, then copy it to WhatsApp or the clinical notes. Red flags stop the plan.</span></li>
+        </ul>
+        <div class="metrics"><span><b>23</b>clinical factors</span><span><b>181</b>exercises</span></div>
+        <a class="btn primary" href="https://josesyson-physio.github.io/exercise-prescript-or/" target="_blank" rel="noopener">Open the Prescriptor</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<div class="interlude"><p>Tomorrow's clinicians are in classrooms today, <em>and many of them can't afford the book.</em></p></div>
+
+<!-- ================= ACT III · THE STUDENT ================= -->
+<section class="act" id="act3" data-cp="Act III · The student">
+  <div class="act-open" style="--pos:50% 40%">
+    <div class="bg" aria-hidden="true"><img src="img/anat-posterior.webp" alt="" loading="lazy"></div>
+    <div class="wrap">
+      <span class="chip mono">Act III · The student</span>
+      <span class="numeral" aria-hidden="true">III</span>
+      <h2>Learning without walls</h2>
+      <p class="lead">Talent shouldn't depend on a coaching fee or a phone signal. So learning became free, offline, and something you can play.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <article class="case" id="learn">
+      <div class="visual"><div class="halo"></div>
+        <div class="art raised tilt">
+          <svg viewBox="0 0 300 300" aria-hidden="true">
+            <image href="img/logo-learn.png" x="110" y="40" width="80" height="80"/>
+            <g font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="1.5">
+              <rect x="40" y="145" width="220" height="34" rx="17" fill="#0e0f11"/><text x="58" y="166" fill="#8f939b">Q · Explain the gait cycle</text>
+              <rect x="40" y="188" width="220" height="34" rx="17" fill="#0e0f11"/><text x="58" y="209" fill="#e3b04b">MARKS · 2 5 10 15 20</text>
+              <rect x="40" y="231" width="220" height="34" rx="17" fill="#0e0f11"/><text x="58" y="252" fill="#5fd39a">● OFFLINE · ANSWER READY</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="txt">
+        <div class="who"><span class="logo-tile full"><img src="img/logo-learn.png" alt="Learn Anywhere logo"></span><div><h3>Learn Anywhere</h3><span class="status mono"><i></i>Live · free and open source</span></div></div>
+        <p class="hook">Exam-ready answers, even with no signal.</p>
+        <ul class="beats">
+          <li><b>The problem</b><span>Many physiotherapy students can't afford coaching or expensive books, and the network drops just when they sit down to study.</span></li>
+          <li><b>What I built</b><span>Answers sized to the marks (2 to 20), with flowcharts, memory tricks, evidence tables, MCIDs, viva questions and MCQs, mapped to Indian university syllabi from BPT to MPT.</span></li>
+          <li><b>What changes</b><span>Installed once, it works offline, and any answer saves as a PDF.</span></li>
+        </ul>
+        <a class="btn primary" href="https://josesyson-physio.github.io/learn-anywhere/" target="_blank" rel="noopener">Open Learn Anywhere</a>
+      </div>
+    </article>
+
+    <article class="case flip" id="play">
+      <div class="visual"><div class="halo"></div>
+        <div class="tilt" style="position:relative">
+          <div class="win"><div class="scr"><img src="img/gamedu-clinic.webp" alt="Gamified Edu: the Futuristic Smart Clinic world" loading="lazy"></div></div>
+          <div class="win second"><div class="scr"><img src="img/gamedu-home.webp" alt="Gamified Edu home screen" loading="lazy" style="aspect-ratio:4/3;object-fit:cover;object-position:top"></div></div>
+        </div>
+      </div>
+      <div class="txt">
+        <div class="who"><span class="logo-tile"><img src="img/logo-gamedu.svg" alt="Gamified Edu logo"></span><span class="logo-tile full"><img src="img/logo-anatomyrun.png" alt="Anatomy Run logo"></span><div><h3>Gamified Edu &amp; Anatomy Run</h3><span class="status mono"><i></i>Live · plays offline</span></div></div>
+        <p class="hook">Learn it. Play it. Master it.</p>
+        <ul class="beats">
+          <li><b>The problem</b><span>Anatomy is memorised the night before the exam, then forgotten.</span></li>
+          <li><b>What I built</b><span>Anatomy Run: 22 levels where you collect clinical clues and make the diagnosis, reviewed by MSK and neuro clinicians. Its rewards build Jo's Clinic, all the way to a Futuristic Smart Clinic.</span></li>
+          <li><b>What changes</b><span>No sign-up, no ads, no tracking. New worlds for rocket science and AI in remote villages are live too.</span></li>
+        </ul>
+        <div class="metrics"><span><b>22</b>levels</span><span><b>3</b>worlds live</span></div>
+        <a class="btn primary" href="https://josesyson-physio.github.io/GamEdu/" target="_blank" rel="noopener">Play Gamified Edu</a>
+      </div>
+    </article>
+
+    <article class="case" id="rush">
+      <div class="visual"><div class="halo"></div>
+        <div class="tilt" style="position:relative">
+          <div class="win"><div class="scr"><img src="img/rehab-street.webp" alt="Rehab Rush: street level in the morning, Jo beside a patient" loading="lazy"></div></div>
+          <div class="win second"><div class="scr"><img src="img/rehab-suspects.webp" alt="Rehab Rush: suspects at the shoulder district" loading="lazy"></div></div>
+        </div>
+      </div>
+      <div class="txt">
+        <div class="who"><span class="logo-tile"><img src="img/mp-mark.png" alt="MotionPlus mark"></span><div><h3>Rehab Rush 3D</h3><span class="status lab mono"><i></i>3D game · in development</span></div></div>
+        <p class="hook">A Tamil town, laid out as a human body.</p>
+        <ul class="beats">
+          <li><b>The story</b><span>Jo, the town's fastest home-visit physio, runs through 15 districts, from the temple hill of the brain to the paddy terraces of the feet.</span></li>
+          <li><b>The play</b><span>22 missions, each a real condition: scan, spot the error, catch the culprit (Sticky Capsule, Wobbly ATFL, Sleepy Quad), pick the right rehab kit and heal.</span></li>
+          <li><b>The care</b><span>Built-in movement breaks every few missions, so learning never costs the player's own body.</span></li>
+        </ul>
+        <a class="btn" href="#contact">Ask to play</a>
+      </div>
+    </article>
+
+    <article class="case flip" id="atlas">
+      <div class="visual"><div class="halo"></div>
+        <div class="tilt"><div class="win"><div class="scr"><img src="img/anat-figure4.webp" alt="3D plate from the Sprint Biomechanics atlas" loading="lazy"></div></div></div>
+      </div>
+      <div class="txt">
+        <div class="who"><span class="logo-tile"><img src="img/mp-mark.png" alt="MotionPlus mark"></span><div><h3>The Living Atlas of Sprint Biomechanics</h3><span class="status mono"><i></i>Live · MotionPlus Education</span></div></div>
+        <p class="hook">Scan a page. Watch it move.</p>
+        <ul class="beats">
+          <li><b>The idea</b><span>A 26-page illustrated atlas and clinical textbook, with 3D anatomical plates.</span></li>
+          <li><b>The magic</b><span>Every QR badge opens a slow-motion scene in the Motion Lab, comparing optimal mechanics with compensation and risk.</span></li>
+          <li><b>The scenes</b><span>12 of them, from the hamstring's parachute brake to 90-millisecond ground contact.</span></li>
+        </ul>
+        <div class="metrics"><span><b>26</b>pages</span><span><b>12</b>scenes</span></div>
+        <a class="btn primary" href="https://josesyson-physio.github.io/motionplusedu/" target="_blank" rel="noopener">Open the Motion Lab</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<div class="interlude"><p>Then the field called. <em>Athletes in villages, with talent and no lab.</em></p></div>
+
+<!-- ================= ACT IV · THE ATHLETE ================= -->
+<section class="act" id="act4" data-cp="Act IV · The athlete">
+  <div class="act-open" style="--pos:50% 30%">
+    <div class="bg" aria-hidden="true"><img src="img/anat-achilles.webp" alt="" loading="lazy"></div>
+    <div class="wrap">
+      <span class="chip mono">Act IV · The athlete</span>
+      <span class="numeral" aria-hidden="true">IV</span>
+      <h2>Performance, for everyone</h2>
+      <p class="lead">Lab testing belongs to athletes who can pay for it. I wanted the same clarity on a dusty ground, from one phone.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <article class="case" id="sportgram">
+      <div class="visual"><div class="halo"></div>
+        <div class="art raised tilt">
+          <svg viewBox="0 0 300 300" aria-hidden="true">
+            <image href="img/logo-sportgram.png" x="115" y="30" width="70" height="70"/>
+            <g font-family="JetBrains Mono,monospace" font-size="10" letter-spacing="1.5" fill="#8f939b">
+              <text x="40" y="135">VO2 MAX · TIER B</text><rect x="40" y="143" width="220" height="8" rx="4" fill="#0e0f11"/><rect x="40" y="143" width="160" height="8" rx="4" fill="#e3b04b"/>
+              <text x="40" y="180">LEFT / RIGHT · HOP</text><rect x="40" y="188" width="104" height="8" rx="4" fill="#cfc9bd"/><rect x="152" y="188" width="86" height="8" rx="4" fill="#ff6a4d"/>
+              <text x="40" y="225">DAILY CHECK-IN · STREAK 12</text>
+              <g fill="#5fd39a"><circle cx="46" cy="245" r="6"/><circle cx="64" cy="245" r="6"/><circle cx="82" cy="245" r="6"/><circle cx="100" cy="245" r="6"/><circle cx="118" cy="245" r="6"/></g>
+            </g>
+            <text x="150" y="285" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" letter-spacing="2" fill="#5b5f67">ILLUSTRATIVE</text>
+          </svg>
+        </div>
+      </div>
+      <div class="txt">
+        <div class="who"><span class="logo-tile full"><img src="img/logo-sportgram.png" alt="Sportgram logo"></span><div><h3>Sportgram</h3><span class="status mono"><i></i>Live · works offline</span></div></div>
+        <p class="hook">Find your weak side with equipment anyone can afford.</p>
+        <ul class="beats">
+          <li><b>The problem</b><span>Village and low-income athletes could never pay for lab testing.</span></li>
+          <li><b>What I built</b><span>A free sports app with validated, versioned VO2 max equations ranked by accuracy tier, left and right differences, and a daily check-in that compares each athlete with their own baseline.</span></li>
+          <li><b>What changes</b><span>Athletes train with the coach, trainer or physio they choose, and results stay on their phone.</span></li>
+        </ul>
+        <a class="btn primary" href="https://josesyson-physio.github.io/athlt-perf/" target="_blank" rel="noopener">Open Sportgram</a>
+      </div>
+    </article>
+
+    <article class="case flip" id="sprint">
+      <div class="visual"><div class="halo"></div>
+        <div class="tilt"><div class="win"><div class="scr" style="background:#000"><img src="img/anat-neuro.webp" alt="" loading="lazy" style="aspect-ratio:16/10;object-fit:cover;object-position:50% 30%;opacity:.85"></div></div></div>
+      </div>
+      <div class="txt">
+        <div class="who"><span class="logo-tile"><img src="img/mp-mark.png" alt="MotionPlus mark"></span><div><h3>SPRINTIQ</h3><span class="status lab mono"><i></i>Private beta · for clubs</span></div></div>
+        <p class="hook">Measure. Analyse. Train. Perform.</p>
+        <ul class="beats">
+          <li><b>The problem</b><span>Sprint coaches judge mechanics by eye, and wearable data sits in separate apps.</span></li>
+          <li><b>What I built</b><span>A sprint analysis engine: on-device pose estimation from one camera or three zones, wearable import, physical tests and a Physio Brain grounded in the Learn Anywhere library.</span></li>
+          <li><b>What changes</b><span>A training protocol and a PDF report, where every number is labelled as measured, video-derived or estimated.</span></li>
+        </ul>
+        <a class="btn" href="#contact">Request access</a>
+      </div>
+    </article>
+
+    <article class="case" id="cricket">
+      <div class="visual"><div class="halo"></div>
+        <div class="art raised tilt">
+          <svg viewBox="0 0 300 300" aria-hidden="true">
+            <circle cx="150" cy="150" r="34" fill="#121316" stroke="#e3b04b" stroke-width="2"/>
+            <text x="150" y="146" text-anchor="middle" font-family="Michroma,sans-serif" font-size="9" fill="#e3b04b">PLAYER</text><text x="150" y="160" text-anchor="middle" font-family="Michroma,sans-serif" font-size="9" fill="#e3b04b">PROFILE</text>
+            <g font-family="JetBrains Mono,monospace" font-size="8.5" letter-spacing="1" fill="#cfc9bd" text-anchor="middle">
+              <g><circle cx="150" cy="40" r="5" fill="#8f939b"/><text x="150" y="28">MATCH SCORER</text></g>
+              <g><circle cx="250" cy="95" r="5" fill="#8f939b"/><text x="252" y="82">CHECK-IN</text></g>
+              <g><circle cx="250" cy="205" r="5" fill="#8f939b"/><text x="250" y="225">NETS</text></g>
+              <g><circle cx="150" cy="260" r="5" fill="#8f939b"/><text x="150" y="282">BODY TWIN</text></g>
+              <g><circle cx="50" cy="205" r="5" fill="#8f939b"/><text x="50" y="225">KINETIC CHAIN</text></g>
+              <g><circle cx="50" cy="95" r="5" fill="#8f939b"/><text x="52" y="82">MUSCLE IQ</text></g>
+            </g>
+            <g stroke="#e3b04b" stroke-width="1.2" stroke-dasharray="3 5" opacity=".7">
+              <path d="M150 45V116M246 98 180 136M246 202 180 164M150 255V184M54 202 120 164M54 98 120 136"><animate attributeName="stroke-dashoffset" from="16" to="0" dur="1.2s" repeatCount="indefinite"/></path>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="txt">
+        <div class="who"><span class="logo-tile"><img src="img/mp-mark.png" alt="MotionPlus mark"></span><div><h3>Cricket Copilot</h3><span class="status lab mono"><i></i>Private · team only</span></div></div>
+        <p class="hook">Every input, one player, one clear answer.</p>
+        <ul class="beats">
+          <li><b>The problem</b><span>Scores, nets, wellness and biomechanics live in different notebooks, and nobody joins them up.</span></li>
+          <li><b>What I built</b><span>A cricket intelligence system: daily apps for match scoring, check-ins, nets and replays, therapist apps for the kinetic chain, muscles and a body twin, all feeding one player profile.</span></li>
+          <li><b>What changes</b><span>A clear report on training focus, the mistake point and the pattern to keep, plus a chat grounded in the player's own data.</span></li>
+        </ul>
+        <a class="btn" href="#contact">Talk about your team</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<div class="interlude"><p>Patient, clinic, student, athlete. <em>Every one of them answers to a single idea.</em></p></div>
+
+<!-- ================= ACT V · INCLUSIVE.SI ================= -->
+<section class="isi" id="inclusive" data-cp="Act V · Inclusive.Si">
+  <div class="wrap">
+    <div class="eye" aria-hidden="true">
+      <span class="ripple"></span><span class="ripple"></span><span class="ripple"></span><span class="ripple"></span>
+      <svg viewBox="0 0 200 120">
+        <g class="lid"><path d="M10 60 Q100 -10 190 60 Q100 130 10 60Z" fill="none" stroke="#efe9dd" stroke-width="9" stroke-linejoin="round"/>
+        <g class="iris"><circle cx="100" cy="60" r="24" fill="none" stroke="#efe9dd" stroke-width="6" stroke-dasharray="27 10.7"/></g>
+        <circle cx="100" cy="60" r="10" fill="#7b7bff"><animate attributeName="r" values="10;12;10" dur="3s" repeatCount="indefinite"/></circle></g>
+      </svg>
+    </div>
+    <div class="title"><span class="mono gold">Act V · Everyone</span><h2>Inclusive<b>.Si</b></h2><span class="mono">Inclusive super intelligence</span></div>
+    <p class="quote">"Super intelligence begins when no mind is left out."</p>
+    <div class="sec-head" style="align-items:center;text-align:center;margin-inline:auto"><p>The eye is the third eye: in India, its opening is the opening of wisdom. The circle around it is inclusion. Everything you have just seen was built under Inclusive.Si, with people from our clinics. Patients became creators.</p></div>
+    <div class="pillars">
+      <div class="pillar raised notch" style="--off:30"><svg class="ring" viewBox="0 0 54 54"><circle class="bg" cx="27" cy="27" r="22"/><circle class="fg" cx="27" cy="27" r="22" transform="rotate(-90 27 27)"/></svg><h4>Physical</h4><p>An accessible workplace inside a centre people already visit.</p></div>
+      <div class="pillar raised" style="--off:45"><svg class="ring" viewBox="0 0 54 54"><circle class="bg" cx="27" cy="27" r="22"/><circle class="fg" cx="27" cy="27" r="22" transform="rotate(-90 27 27)"/></svg><h4>Financial</h4><p>Shared equipment and AI tools at no or low cost.</p></div>
+      <div class="pillar raised" style="--off:55"><svg class="ring" viewBox="0 0 54 54"><circle class="bg" cx="27" cy="27" r="22"/><circle class="fg" cx="27" cy="27" r="22" transform="rotate(-90 27 27)"/></svg><h4>Social</h4><p>A marketplace that brings work to people, with a public record of what they finished.</p></div>
+      <div class="pillar raised" style="--off:65"><svg class="ring" viewBox="0 0 54 54"><circle class="bg" cx="27" cy="27" r="22"/><circle class="fg" cx="27" cy="27" r="22" transform="rotate(-90 27 27)"/></svg><h4>Resources</h4><p>Learning by doing real projects, next to other makers.</p></div>
+    </div>
+    <div class="journey">
+      <div><h4>UNSEEN</h4><p>A low score is a starting line, not a verdict.</p></div>
+      <div><h4>SEEN</h4><p>Therapists look again and find what stands out, through the Blossoming Mind talent assessment.</p></div>
+      <div><h4 class="gold">UNSTOPPABLE</h4><p>A strengths profile, a care pathway and a route to independent income through skills.</p></div>
+    </div>
+    <div class="milestones">
+      <div class="pressed"><span class="mono">June 2024</span><b>MotionPlus Rehab</b></div>
+      <div class="pressed"><span class="mono">July 2024</span><b>Uniquorns</b></div>
+      <div class="pressed"><span class="mono">May 2026</span><b>Smart Rehab &amp; Uniquorns Eduplay</b></div>
+      <div class="pressed"><span class="mono">July 2026</span><b>Rewire Rehab</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ROAD AHEAD ================= -->
+<section class="road wrap" id="road" data-cp="The road ahead">
+  <div class="cols">
+    <div>
+      <div class="sec-head"><span class="mono">Epilogue · The road ahead</span><h2>Taking physiotherapy to the next level</h2><p>Physiotherapy changes lives, but too much of it still runs on paper, memory and access to expensive books. The plan is to give every therapist, student and athlete the tools bigger professions take for granted.</p></div>
+      <div class="sec-head" style="margin-bottom:18px"><span class="mono">The arsenal</span></div>
+      <div class="arsenal">
+        <span><b>Clinic</b>Assessment &amp; outcome measures</span>
+        <span><b>Clinic</b>MSK, neuro &amp; paediatric rehab</span>
+        <span><b>Movement</b>Posture, gait &amp; sprint biomechanics</span>
+        <span><b>Build</b>Offline-first, private-by-design apps</span>
+        <span><b>Vision</b>On-device pose detection</span>
+        <span><b>AI</b>Grounded reports &amp; physio brains</span>
+        <span><b>Play</b>Game design for learning</span>
+        <span><b>Teach</b>Exam-ready answers &amp; atlases</span>
+      </div>
+    </div>
+    <ol class="route">
+      <li class="raised now"><span class="mono">Phase 1 · Done</span><h4>Measure everything</h4><p>Standardised assessments on any phone, scored instantly, so progress is shown in numbers.</p></li>
+      <li class="raised now"><span class="mono">Phase 2 · Done</span><h4>See movement</h4><p>Posture, gait, joint angles and sprint mechanics, read by the camera, on the device.</p></li>
+      <li class="raised now"><span class="mono">Phase 3 · Live</span><h4>Teach without walls</h4><p>Free, offline libraries and games, so nobody fails because they couldn't afford coaching.</p></li>
+      <li class="raised"><span class="mono">Phase 4 · Building</span><h4>Connect clinic, home and field</h4><p>One ecosystem from FindPhysio to the home programme to the athlete's daily check-in.</p></li>
+      <li class="raised"><span class="mono">Phase 5 · Horizon</span><h4>Pods across India</h4><p>Inclusive.Si pods with computers, AI tools and 3D printers inside rehab centres, starting in Hyderabad, then reaching villages.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="contact" id="contact" data-cp="Contact">
+  <div class="beam" aria-hidden="true"></div>
+  <div class="sky" aria-hidden="true"><span>S</span></div>
+  <div class="wrap">
+    <span class="mono gold" style="position:relative">The last page is yours</span>
+    <h2>Light the signal</h2>
+    <p class="sub">Clinic, university, club, investor or fellow therapist? Press the button, and let's build the next chapter together.</p>
+    <button class="power" id="power" type="button" aria-expanded="false" aria-controls="reveal" aria-label="Show contact links">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v8"/><path d="M6.3 6.8a8 8 0 1 0 11.4 0"/></svg>
+    </button>
+    <div class="power-label mono" id="powerLabel">Press to light it</div>
+    <div class="reveal" id="reveal" hidden>
+      <div class="channels">
+        <a class="chan wa" href="https://wa.me/qr/SIRYCSVVYMUAI1" target="_blank" rel="noopener" style="--c:#25d366">
+          <span class="freq mono">CH 01 · Direct line</span>
+          <span class="ico"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></span>
+          <b>WhatsApp</b><small>Fastest way to reach me. Scan or tap.</small>
+          <span class="qrwrap"><img src="whatsapp-qr.png" alt="WhatsApp QR code for Dr Syson Jose" width="150" height="150"></span>
+          <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="go">Open chat →</span>
+        </a>
+        <a class="chan li" href="https://www.linkedin.com/in/syson-jose-s-269458134" target="_blank" rel="noopener" style="--c:#4a9be8">
+          <span class="freq mono">CH 02 · Professional</span>
+          <span class="ico"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg></span>
+          <b>LinkedIn</b><small>Career, clinics and collaborations.</small><code>in/syson-jose-s</code>
+          <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="go">Connect →</span>
+        </a>
+        <a class="chan ig" href="https://www.instagram.com/inclusive.si" target="_blank" rel="noopener" style="--c:#e1306c">
+          <span class="freq mono">CH 03 · Behind the scenes</span>
+          <span class="ico"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1-4 .2-5.6 1.8-5.8 5.8C2 9 2 9.3 2 12s0 3 .1 4.1c.2 4 1.8 5.6 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c4-.2 5.6-1.8 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.2-4-1.8-5.6-5.8-5.8C15 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1 3 .1 3.9 1 4.1 4.1.1 1 .1 1.3.1 4s0 3-.1 4c-.2 3-1.1 3.9-4.1 4.1-1 .1-1.3.1-4 .1s-3 0-4-.1c-3-.2-3.9-1.1-4.1-4.1-.1-1-.1-1.3-.1-4s0-3 .1-4C4.1 4.9 5 4 8 3.9c1-.1 1.3-.1 4-.1z"/></svg></span>
+          <b>Instagram</b><small>Inclusive.Si: pods, people and new apps.</small><code>@inclusive.si</code>
+          <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="go">Follow →</span>
+        </a>
+        <a class="chan fp" href="https://www.findphysio.org" target="_blank" rel="noopener" style="--c:#e3b04b">
+          <span class="freq mono">CH 04 · For patients</span>
+          <span class="ico"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span>
+          <b>FindPhysio</b><small>Need treatment? Find a physio near you.</small><code>findphysio.org</code>
+          <span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="go">Visit →</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
 
-<footer><div class="wrap mono"><span>© 2026 Dr Syson Jose S, PT</span><span>MotionPlus Physio</span></div></footer>
+<footer><div class="wrap mono"><span>© 2026 Dr Syson Jose S, PT · Founder, Inclusive.Si</span><a class="li-link" href="https://www.linkedin.com/in/syson-jose-s-269458134" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16"><path fill="currentColor" d="M4.98 3.5A2.5 2.5 0 1 1 5 8.5a2.5 2.5 0 0 1-.02-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.79-1.7-2.79-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></svg>LinkedIn</a><img src="img/mp-logo.png" alt="MotionPlus Physio" width="141" height="22"></div></footer>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
 (() => {
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const fine = matchMedia('(pointer: fine)').matches;
-const rand=(a,b)=>a+Math.random()*(b-a);
-const DPR=Math.min(devicePixelRatio||1,2);
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine=matchMedia('(pointer: fine)').matches;
 const root=document.documentElement;
+const clamp=x=>Math.min(Math.max(x,0),1);
 
-/* ---------- power-on intro: once per visit ---------- */
+/* power-on intro, once per visit */
 const boot=document.getElementById('boot');
-let seen=false;try{seen=sessionStorage.getItem('booted')==='1';sessionStorage.setItem('booted','1');}catch(_){}
-const endBoot=()=>{boot.classList.add('done');intro();};
-if(seen||reduce){boot.classList.add('done');}
+let seen=false;try{seen=sessionStorage.getItem('booted2')==='1';sessionStorage.setItem('booted2','1');}catch(_){}
+const endBoot=()=>{if(boot.classList.contains('done'))return;boot.classList.add('done');intro();};
+if(seen||reduce)boot.classList.add('done');
 else{boot.addEventListener('animationend',e=>{if(e.animationName==='bootOut')endBoot();});boot.addEventListener('click',endBoot);}
 
-/* ---------- light source follows the cursor ---------- */
-if(fine&&!reduce){
-  let raf=0,mx=0,my=0;
+/* light follows the cursor: lights the armour weave and shifts the soft shadows */
+if(fine&&!reduce){let raf=0,mx=0,my=0;
   addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY;if(!raf)raf=requestAnimationFrame(()=>{raf=0;
-    root.style.setProperty('--sx',(7-(mx/innerWidth-.5)*6).toFixed(2));
-    root.style.setProperty('--sy',(7-(my/innerHeight-.5)*6).toFixed(2));});},{passive:true});
+    root.style.setProperty('--mx',mx+'px');root.style.setProperty('--my',my+'px');
+    root.style.setProperty('--sx',(6-(mx/innerWidth-.5)*6).toFixed(2));root.style.setProperty('--sy',(6-(my/innerHeight-.5)*6).toFixed(2));});},{passive:true});}
+
+/* devices tilt toward the cursor */
+if(fine&&!reduce)document.querySelectorAll('.visual').forEach(v=>{const t=v.querySelector('.tilt');if(!t)return;
+  v.addEventListener('pointermove',e=>{const r=v.getBoundingClientRect();t.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*14+'deg');t.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*10+'deg');});
+  v.addEventListener('pointerleave',()=>{t.style.setProperty('--ry','0deg');t.style.setProperty('--rx','0deg');});});
+
+/* prologue: split into words that light up with scroll */
+const say=document.getElementById('say');
+const gold=new Set(['alone?','paper?','book?','answer.']);
+say.innerHTML=say.textContent.trim().split(/\s+/).map(w=>`<span class="w${gold.has(w)?' g':''}">${w}</span>`).join(' ');
+const words=[...say.querySelectorAll('.w')],pro=document.getElementById('prologue');
+
+/* acts: the background image opens up and drifts as the act arrives */
+const opens=[...document.querySelectorAll('.act-open')];
+
+/* progress bar, story thread, nav highlight */
+const prog=document.querySelector('.progress'),thread=document.getElementById('thread');
+const tLinks=[...thread.querySelectorAll('a')],nLinks=[...document.querySelectorAll('.navbar a')];
+function onScroll(){
+  const vh=innerHeight;
+  prog.style.setProperty('--p',(scrollY/(root.scrollHeight-vh)*100)+'%');
+  if(!reduce){const r=pro.getBoundingClientRect();const p=clamp(-r.top/(r.height-vh)*1.15);const n=Math.round(p*words.length);words.forEach((w,i)=>w.classList.toggle('on',i<n));}
+  opens.forEach(o=>{const r=o.getBoundingClientRect();const p=clamp((vh-r.top)/(vh+r.height*.4));if(reduce){o.style.setProperty('--ci','0%');return;}
+    o.style.setProperty('--ci',(12-12*clamp(p*1.6))+'%');o.style.setProperty('--py',(-p*12)+'%');});
+  const a1=document.getElementById('act1').getBoundingClientRect().top,end=document.getElementById('road').getBoundingClientRect().top;
+  thread.classList.toggle('on',a1<vh*.5&&end>vh*.5);
 }
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);onScroll();
 
-/* ---------- progress + active nav ---------- */
-const prog=document.querySelector('.progress');
-addEventListener('scroll',()=>prog.style.setProperty('--p',(scrollY/(document.documentElement.scrollHeight-innerHeight)*100)+'%'),{passive:true});
-const links=[...document.querySelectorAll('.navbar a')];
-const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id));}),{rootMargin:'-45% 0px -50% 0px'});
-document.querySelectorAll('section[id]').forEach(s=>io.observe(s));
+const actIO=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const id='#'+e.target.id;
+  tLinks.forEach(a=>a.classList.toggle('on',a.getAttribute('href')===id));
+  nLinks.forEach(a=>a.classList.toggle('on',a.getAttribute('href')===id||(id.startsWith('#act')&&a.getAttribute('href')==='#work')));}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('.act,#inclusive,#prologue,#work,#road,#contact').forEach(s=>actIO.observe(s));
 
-/* ---------- status line typing ---------- */
-const lines=['<b>●</b> MotionPlus Assess: 39 assessments online','<b>●</b> Posture scan: plumb line aligned','<b>●</b> Oleveo: clinic records synced','<b>●</b> Ctrl+Move: pain map updated','<b>●</b> Learn Anywhere: library synced offline','<b>●</b> Next: physiotherapy, levelled up'];
-const scan=document.getElementById('scan');
-if(reduce){scan.innerHTML=lines[0];}else{let li=0;(function type(){const txt=lines[li].replace(/<[^>]+>/g,'').slice(2);let i=0;
-  const step=()=>{i++;scan.innerHTML='<b>●</b> '+txt.slice(0,i);if(i<txt.length)setTimeout(step,rand(20,50));else setTimeout(()=>{li=(li+1)%lines.length;type();},2600);};step();})();}
+/* Inclusive.Si rings fill once seen */
+const pIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');pIO.unobserve(e.target);}}),{threshold:.4});
+document.querySelectorAll('.pillar').forEach(p=>pIO.observe(p));
 
-/* ---------- chapters: beats follow scroll progress ---------- */
-const clamp=x=>Math.min(Math.max(x,0),1);
-const chapters=[...document.querySelectorAll('.chapter')].map(el=>({el,beats:[...el.querySelectorAll('.beats li')],p:reduce?1:0}));
-function chProgress(el){const r=el.getBoundingClientRect(),vh=innerHeight;
-  if(getComputedStyle(el.querySelector('.stick')).position==='sticky')return clamp((vh*.55-r.top)/(r.height-vh+vh*.55));
-  return clamp((vh*.9-r.top)/(r.height*.95));}
-function beatsTick(){chapters.forEach(ch=>{ch.p=reduce?1:chProgress(ch.el);const b=ch.p<.34?0:ch.p<.67?1:2;ch.beats.forEach((li,i)=>li.classList.toggle('on',reduce||i===b));});}
-
-/* ---------- one particle world that becomes every product ---------- */
-const FORMS={
-  hero:['Human form','Movement is medicine'],profile:['Human form','The clinician'],
-  'ch-find':['Map pin','FindPhysio'],'ch-oleveo':['Leaf','Oleveo'],'ch-ctrl':['Pain map','Ctrl+Move'],
-  'ch-assess':['Score dials','MotionPlus Assess'],'ch-posture':['Skeleton + plumb line','Posture Analysis'],
-  'ch-learn':['Knowledge sphere','Learn Anywhere'],'ch-inclusive':['The eye','Inclusive.si'],
-  mission:['Double helix','The next level'],skills:['Core','Skills'],contact:['Power','Connect']};
-const hudForm=document.getElementById('hudForm'),hudName=document.getElementById('hudName');
-let current='hero',chP=0;
-const secObs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){current=e.target.id;const f=FORMS[current];if(f&&hudForm){hudForm.textContent=f[0];hudName.textContent=f[1];}}}),{rootMargin:'-45% 0px -45% 0px'});
-Object.keys(FORMS).forEach(id=>{const el=document.getElementById(id);if(el)secObs.observe(el);});
-
-(function world(){
-  const cv=document.getElementById('world');
-  if(!window.THREE||!cv){beatsLoop();return;}
-  let renderer;try{renderer=new THREE.WebGLRenderer({canvas:cv,antialias:false,alpha:true,powerPreference:'high-performance'});}catch(_){cv.remove();beatsLoop();return;}
-  const small=innerWidth<760,N=small?3600:7000,PR=Math.min(devicePixelRatio||1,small?1.5:2);
-  renderer.setPixelRatio(PR);renderer.setSize(innerWidth,innerHeight,false);
-  const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(38,innerWidth/innerHeight,.1,100);camera.position.set(0,0,8.2);
-  const group=new THREE.Group();scene.add(group);
-  let seed=42;const R=()=>{seed=(seed*16807)%2147483647;return(seed-1)/2147483646;};
-  const G=[227/255,176/255,75/255],INK=[.86,.84,.8],SAGE=[.56,.76,.66],RED=[1,.35,.24],BLUE=[.42,.48,1],GREEN=[.36,.76,.56],DIM=[.35,.36,.4];
-  const sph=(cx,cy,cz,rx,ry,rz)=>{const u=R()*2-1,a=R()*Math.PI*2,s=Math.sqrt(1-u*u);return[cx+rx*s*Math.cos(a),cy+ry*u,cz+rz*s*Math.sin(a)];};
-  const tube=(a,b,r)=>{const t=R(),ang=R()*Math.PI*2,x=a[0]+(b[0]-a[0])*t,y=a[1]+(b[1]-a[1])*t,z=(a[2]||0)+((b[2]||0)-(a[2]||0))*t;return[x+Math.cos(ang)*r,y+(R()-.5)*.02,z+Math.sin(ang)*r];};
-  const pick=w=>{let s=R()*w.reduce((a,b)=>a+b,0);for(let i=0;i<w.length;i++){s-=w[i];if(s<=0)return i;}return w.length-1;};
-  // human figure built from anatomical primitives
-  const BODY=[[.06,()=>sph(0,1.58,0,.24,.29,.25)],[.02,()=>tube([0,1.3],[0,1.18],.1)],[.2,()=>sph(0,.78,0,.47,.5,.24)],[.08,()=>sph(0,.12,0,.38,.24,.22)],
-    [.045,()=>tube([-.5,1.12],[-.7,.42],.085)],[.045,()=>tube([.5,1.12],[.7,.42],.085)],[.04,()=>tube([-.7,.42],[-.78,-.25],.07)],[.04,()=>tube([.7,.42],[.78,-.25],.07)],
-    [.08,()=>tube([-.2,-.05],[-.23,-.98],.12)],[.08,()=>tube([.2,-.05],[.23,-.98],.12)],[.065,()=>tube([-.23,-.98],[-.24,-1.86],.09)],[.065,()=>tube([.23,-.98],[.24,-1.86],.09)],
-    [.015,()=>sph(-.24,-1.92,.08,.08,.03,.14)],[.015,()=>sph(.24,-1.92,.08,.08,.03,.14)]];
-  const bodyPt=()=>BODY[pick(BODY.map(b=>b[0]))][1]();
-  const forms={};
-  const make=(name,fn)=>{const P=new Float32Array(N*3),C=new Float32Array(N*3);for(let i=0;i<N;i++){const[p,c]=fn(i);P.set(p,i*3);C.set(c,i*3);}forms[name]={P,C};};
-  make('body',i=>{const p=bodyPt();const edge=R()<.12;return[p,edge?G:INK.map(v=>v*(.55+R()*.35))];});
-  make('pin',i=>{const k=R();let p;
-    if(k<.6){do{p=sph(0,.75,0,.85,.85,.85);}while(Math.hypot(p[0],p[1]-.75)<.33&&p[2]>0);}
-    else if(k<.82){const t=R(),ang=R()*Math.PI*2,r=.8*(1-t)*(1-t*.1);p=[Math.cos(ang)*r,.45-t*1.95,Math.sin(ang)*r];}
-    else{const ring=Math.floor(R()*3),rr=.6+ring*.55,ang=R()*Math.PI*2;p=[Math.cos(ang)*rr,-1.6,Math.sin(ang)*rr];}
-    return[p,k<.82?G:G.map(v=>v*.45)];});
-  make('leaf',i=>{const k=R();let x,y,z;
-    if(k<.12){const u=R()*2-1;x=u*1.7;y=0;z=0;}else{const u=R()*2-1,w=.8*Math.sqrt(1-u*u)*(1-.25*u),v=(R()*2-1);x=u*1.7;y=v*w;z=.25*(y*y)-.15*u*u;}
-    const a=-.6,c=Math.cos(a),s=Math.sin(a);return[[x*c-y*s,x*s+y*c,z],k<.12?[.9,.95,.9]:SAGE.map(v=>v*(.7+R()*.4))];});
-  make('heat',i=>{const p=bodyPt();return[p,INK];});
-  const heatHot=new Float32Array(N);{const P=forms.heat.P,spots=[[0,1.22],[0,.25],[-.45,1.05],[.23,-.98],[-.23,-.98]];for(let i=0;i<N;i++){let m=0;spots.forEach(([x,y])=>{const d=Math.hypot(P[i*3]-x,P[i*3+1]-y);m=Math.max(m,Math.exp(-d*d/.05));});heatHot[i]=m;}}
-  make('dial',i=>{const ring=Math.floor(R()*3),r=[1.75,1.3,.85][ring],a=R()*Math.PI*2,th=.06;const k=R();
-    if(k<.88)return[[Math.cos(a)*r+(R()-.5)*th,Math.sin(a)*r+(R()-.5)*th,(R()-.5)*th],a<[5.3,4.1,5.7][ring]?G:DIM];
-    const t=R();return[[-2+t*4,-1.9+t*t*1.3+(R()-.5)*.03,.6],GREEN];});
-  const SK=[[[0,1.62],[0,1.3]],[[-.55,1.15],[.55,1.15]],[[0,1.3],[0,.05]],[[-.3,.05],[.3,.05]],[[-.55,1.15],[-.75,.42]],[[.55,1.15],[.75,.42]],[[-.75,.42],[-.8,-.25]],[[.75,.42],[.8,-.25]],
-    [[-.22,.05],[-.24,-.98]],[[.22,.05],[.24,-.98]],[[-.24,-.98],[-.25,-1.9]],[[.24,-.98],[.25,-1.9]]];
-  const JT=[[0,1.62],[-.55,1.15],[.55,1.15],[-.3,.05],[.3,.05],[-.24,-.98],[.24,-.98],[-.25,-1.9],[.25,-1.9],[-.75,.42],[.75,.42]];
-  make('posture',i=>{const k=R();
-    if(k<.12){const y=2.2-R()*4.4;return[[0,Math.round(y*12)/12,.35],G];}
-    if(k<.3){const j=JT[Math.floor(R()*JT.length)];return[sph(j[0],j[1],0,.07,.07,.07),G];}
-    if(k<.36){const lv=[1.15,.05][Math.floor(R()*2)],x=(R()*2-1)*1.1;return[[x,lv,.2],GREEN];}
-    if(k<.42){const a=R()*Math.PI*2,r=.22;return[[Math.cos(a)*r,1.62+Math.sin(a)*r*1.2,0],INK];}
-    const s=SK[Math.floor(R()*SK.length)];return[tube(s[0],s[1],.025),INK.map(v=>v*.8)];});
-  make('learn',i=>{const k=R();if(k<.7){const n=i/N,phi=Math.acos(1-2*((i*0.618)%1)),th=i*2.399;const r=1.55;return[[r*Math.sin(phi)*Math.cos(th),r*Math.cos(phi),r*Math.sin(phi)*Math.sin(th)],R()<.2?G:INK.map(v=>v*.7)];}
-    const c=Math.floor(R()*6),ca=c*1.05,cp=[Math.cos(ca)*1.55,Math.sin(c*2.1)*.9,Math.sin(ca)*1.55];return[sph(cp[0],cp[1],cp[2],.22,.22,.22),G];});
-  make('eye',i=>{const k=R();
-    if(k<.3){const t=R()*2-1,top=R()<.5?1:-1;const x=t*1.7,y=top*.75*(1-t*t);return[[x,y,(R()-.5)*.05],INK];}
-    if(k<.45){const a=R()*Math.PI*2;if((a%2.094)>1.5)return[[0,0,0],BLUE];const r=.5;return[[Math.cos(a)*r,Math.sin(a)*r,.05],INK];}
-    if(k<.6){const r=Math.sqrt(R())*.22,a=R()*Math.PI*2;return[[Math.cos(a)*r,Math.sin(a)*r,.1],BLUE];}
-    const a=R()*Math.PI*2,ring=k<.85?2.3:1.9+Math.floor(R()*3)*.12;return[[Math.cos(a)*ring,Math.sin(a)*ring*.82,(R()-.5)*.3],R()<.5?G:BLUE];});
-  make('helix',i=>{const t=R(),y=-2.2+t*4.4,a=t*Math.PI*6,s=R()<.5?0:Math.PI;const k=R();
-    if(k<.15){const r=R()*2-1;return[[Math.cos(a)*.8*r,y,Math.sin(a)*.8*r],INK.map(v=>v*.6)];}
-    return[[Math.cos(a+s)*.8,y,Math.sin(a+s)*.8],s?G:SAGE];});
-  make('core',i=>{const k=R();if(k<.65)return[sph(0,0,0,1.4,1.4,1.4),INK.map(v=>v*.6)];const a=R()*Math.PI*2,r=1.9+(R()-.5)*.08,tilt=Math.floor(R()*3);
-    const p=[Math.cos(a)*r,Math.sin(a)*r*.25,Math.sin(a)*r];const ca=Math.cos(tilt),sa=Math.sin(tilt);return[[p[0]*ca-p[1]*sa,p[0]*sa+p[1]*ca,p[2]],G];});
-  make('power',i=>{const k=R();if(k<.75){let a;do{a=R()*Math.PI*2;}while(Math.abs(((a+Math.PI/2)%(Math.PI*2))-Math.PI)>2.65);return[[Math.cos(a)*1.4+(R()-.5)*.12,Math.sin(a)*1.4+(R()-.5)*.12,(R()-.5)*.12],G];}
-    return[[(R()-.5)*.12,.2+R()*1.4,(R()-.5)*.12],G];});
-  const MAP={hero:'body',profile:'body','ch-find':'pin','ch-oleveo':'leaf','ch-ctrl':'heat','ch-assess':'dial','ch-posture':'posture','ch-learn':'learn','ch-inclusive':'eye',mission:'helix',skills:'core',contact:'power'};
-  // live buffers start as a scattered cloud
-  const pos=new Float32Array(N*3),col=new Float32Array(N*3),spd=new Float32Array(N),ph=new Float32Array(N),tc=new Float32Array(N*3);
-  for(let i=0;i<N;i++){const p=sph(0,0,0,9,9,9);pos.set(p,i*3);col.set([.2,.2,.22],i*3);spd[i]=.025+R()*.05;ph[i]=R()*6.28;}
-  const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('color',new THREE.BufferAttribute(col,3));
-  const mat=new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,
-    uniforms:{uSize:{value:small?2.6:2.4},uPR:{value:PR},uScan:{value:9},uOpacity:{value:1}},
-    vertexShader:`attribute vec3 color;varying vec3 vC;varying float vG;uniform float uSize,uPR,uScan;
-      void main(){vec4 mv=modelViewMatrix*vec4(position,1.);float g=exp(-pow((position.y-uScan)*7.,2.));vG=g;vC=color;
-      gl_PointSize=uSize*uPR*(1.+g*.7)*(9./-mv.z);gl_Position=projectionMatrix*mv;}`,
-    fragmentShader:`varying vec3 vC;varying float vG;uniform float uOpacity;void main(){float d=length(gl_PointCoord-.5);float a=smoothstep(.5,.05,d);
-      vec3 c=mix(vC,vec3(1.,.86,.55),vG*.8);gl_FragColor=vec4(c*(1.+vG*.5),a*uOpacity*.8);}`});
-  const pts=new THREE.Points(geo,mat);group.add(pts);
-  // faint orbit ring for depth
-  const ringGeo=new THREE.BufferGeometry(),RN=small?300:600,rp=new Float32Array(RN*3);for(let i=0;i<RN;i++){const a=i/RN*Math.PI*2;rp.set([Math.cos(a)*2.6,-2.05,Math.sin(a)*2.6],i*3);}
-  ringGeo.setAttribute('position',new THREE.BufferAttribute(rp,3));const ring=new THREE.Points(ringGeo,new THREE.PointsMaterial({color:0xe3b04b,size:.02,transparent:true,opacity:.35}));group.add(ring);
-  let mx=0,my=0,gx=0,gop=1,started=false,startT=0;
-  addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;},{passive:true});
-  addEventListener('resize',()=>{renderer.setSize(innerWidth,innerHeight,false);camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();});
-  const begin=()=>{started=true;startT=performance.now();};
-  if(boot.classList.contains('done'))begin();else{boot.addEventListener('animationend',e=>{if(e.animationName==='bootOut')begin();});boot.addEventListener('click',begin);}
-  function frame(now){
-    beatsTick();
-    const formName=MAP[current]||'body',F=forms[formName];
-    const chEl=document.getElementById(current);chP=chEl&&chEl.classList.contains('chapter')?chProgress(chEl):0;
-    // colours that react to the story
-    if(formName==='heat'){const k=chP,a1=k<.5?[1,.35,.24]:[.89,.69,.29],a2=k<.5?[.89,.69,.29]:[.36,.76,.56],f=k<.5?k*2:(k-.5)*2,hot=a1.map((v,i)=>v+(a2[i]-v)*f);
-      for(let i=0;i<N;i++){const h=heatHot[i],b2=.4;tc[i*3]=b2+(hot[0]-b2)*h;tc[i*3+1]=b2+(hot[1]-b2)*h;tc[i*3+2]=b2+(hot[2]-b2)*h;}}
-    else tc.set(F.C);
-    const go=started||reduce;
-    for(let i=0;i<N;i++){const j=i*3;const k=reduce?1:spd[i];
-      if(go){let dx=F.P[j]-pos[j],dy=F.P[j+1]-pos[j+1],dz=F.P[j+2]-pos[j+2];const d=Math.sqrt(dx*dx+dy*dy+dz*dz);
-        pos[j]+=dx*k-pos[j+2]*.004*Math.min(d,2);pos[j+1]+=dy*k;pos[j+2]+=dz*k+pos[j]*.004*Math.min(d,2);
-        if(!reduce){const w=.0025;pos[j]+=Math.sin(now*.001+ph[i])*w;pos[j+1]+=Math.cos(now*.0012+ph[i])*w;}}
-      col[j]+=(tc[j]-col[j])*.06;col[j+1]+=(tc[j+1]-col[j+1])*.06;col[j+2]+=(tc[j+2]-col[j+2])*.06;}
-    geo.attributes.position.needsUpdate=true;geo.attributes.color.needsUpdate=true;
-    // placement: beside the text on wide screens, behind it (dimmed) on phones
-    const wide=innerWidth>900,inHero=current==='hero',inCh=current.startsWith('ch-');
-    const tx=wide?(inHero?1.75:inCh?1.85:current==='contact'?0:2.1):0,top=wide?(inHero||inCh?1:current==='contact'?.4:.55):(inHero?.75:.42);
-    gx+=(tx-gx)*.05;gop+=(top-gop)*.05;group.position.x=gx;mat.uniforms.uOpacity.value=gop;ring.material.opacity=.35*gop;
-    const sc=wide?1:.82;group.scale.setScalar(sc);
-    group.rotation.y=(reduce?0:(formName==='learn'||formName==='helix'||formName==='core'||formName==='pin'?now*.00015:Math.sin(now*.00035)*.55))+mx*.5;group.rotation.x=my*.25;
-    if(formName==='leaf'||formName==='eye'||formName==='dial'||formName==='power'){group.rotation.y=mx*.45+Math.sin(now*.0004)*.15;}
-    mat.uniforms.uScan.value=(formName==='body'||formName==='posture'||formName==='heat')&&!reduce?2.2-((now*.0004)%1)*4.6:9;
-    renderer.render(scene,camera);
-    if(!reduce)requestAnimationFrame(frame);
-  }
-  requestAnimationFrame(frame);
-  if(reduce){addEventListener('scroll',()=>requestAnimationFrame(frame),{passive:true});}
-})();
-function beatsLoop(){beatsTick();if(!reduce)requestAnimationFrame(beatsLoop);}
-
-/* explore meter: how much of the profile this visitor has seen, and what's next */
+/* explore meter: how much of the story this visitor has seen, and what's next */
 const cps=[...document.querySelectorAll('[data-cp]')],seenCp=new Set(),ex=document.getElementById('explore');
 const exPct=ex.querySelector('.pct'),exNext=ex.querySelector('.ex-t span'),exLbl=ex.querySelector('.ex-t small');
 const mark=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){seenCp.add(e.target);updateEx();}}),{rootMargin:'-35% 0px -35% 0px'});
 cps.forEach(c=>mark.observe(c));
 function updateEx(){const f=seenCp.size/cps.length;ex.style.setProperty('--ex',f.toFixed(3));exPct.textContent=Math.round(f*100)+'%';
   const next=cps.find(c=>!seenCp.has(c));
-  if(next){exLbl.textContent=Math.round(f*100)+'% of profile seen';exNext.textContent='Next: '+next.dataset.cp+' ↓';ex.href='#'+next.id;ex.classList.remove('done');}
-  else{exLbl.textContent='You\'ve seen it all';exNext.textContent='Let\'s connect →';ex.href='#contact';ex.classList.add('done');}}
+  if(next){exLbl.textContent=Math.round(f*100)+'% of the story seen';exNext.textContent='Next: '+next.dataset.cp+' ↓';ex.href='#'+next.id;ex.classList.remove('done');}
+  else{exLbl.textContent="You've read it all";exNext.textContent="Let's connect →";ex.href='#contact';ex.classList.add('done');}}
 updateEx();
-addEventListener('scroll',()=>ex.classList.toggle('hide',scrollY<innerHeight*.4),{passive:true});ex.classList.add('hide');
+addEventListener('scroll',()=>ex.classList.toggle('hide',scrollY<innerHeight*.5),{passive:true});
 
-/* ---------- contact power button ---------- */
-const power=document.getElementById('power'),rev=document.getElementById('reveal'),pl=document.getElementById('powerLabel');
-power.addEventListener('click',()=>{const on=power.getAttribute('aria-expanded')!=='true';power.setAttribute('aria-expanded',on);rev.hidden=!on;pl.textContent=on?'Connected':'Press to connect';
-  if(on&&window.gsap&&!reduce)gsap.from(rev.querySelectorAll('.qr,.copyrow,.links > *'),{y:18,opacity:0,stagger:.08,duration:.5,ease:'power3.out'});});
-document.getElementById('copyBtn').addEventListener('click',e=>{const b=e.currentTarget,txt='https://www.'+document.getElementById('li').textContent;
-  const done=m=>{b.textContent=m;setTimeout(()=>b.textContent='Copy',1800);};
-  const sel=()=>{const r=document.createRange();r.selectNodeContents(document.getElementById('li'));const s=getSelection();s.removeAllRanges();s.addRange(r);done('Selected');};
-  try{navigator.clipboard.writeText(txt).then(()=>done('Copied'),sel);}catch(_){sel();}});
+/* channel cards: the glow follows the pointer */
+document.querySelectorAll('.chan').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--cx',(e.clientX-r.left)+'px');c.style.setProperty('--cy',(e.clientY-r.top)+'px');}));
+/* contact: light the signal */
+const power=document.getElementById('power'),rev=document.getElementById('reveal'),pl=document.getElementById('powerLabel'),contact=document.getElementById('contact');
+power.addEventListener('click',()=>{const on=power.getAttribute('aria-expanded')!=='true';power.setAttribute('aria-expanded',on);rev.hidden=!on;contact.classList.toggle('lit',on);pl.textContent=on?'Signal lit':'Press to light it';
+  if(on&&window.gsap&&!reduce)gsap.from(rev.querySelectorAll('.chan'),{y:40,opacity:0,rotateX:-20,stagger:.1,duration:.8,ease:'expo.out'});});
 
-/* ---------- link buttons: swipe the knob, or press and hold, to open ---------- */
+/* link buttons: swipe the knob, or press and hold, to open */
 const arrowSvg='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13"/><path d="M13 6l6 6-6 6"/></svg>';
-document.querySelectorAll('a.btn,a.more').forEach(a=>{
-  const text=a.textContent.replace(/\s*→\s*$/,'').trim(),internal=a.getAttribute('href').startsWith('#');
-  a.classList.remove('btn','more');a.classList.add('glide');a.setAttribute('aria-label',text);a.textContent='';
+document.querySelectorAll('a.btn').forEach(a=>{
+  const text=a.textContent.trim(),internal=a.getAttribute('href').startsWith('#');
+  a.classList.remove('btn');a.classList.add('glide');a.setAttribute('aria-label',text);a.textContent='';
   a.insertAdjacentHTML('beforeend','<span class="g-fill"></span><span class="g-label"></span><span class="g-hint" aria-hidden="true"><i>›</i><i>›</i><i>›</i></span><span class="g-knob" aria-hidden="true">'+arrowSvg+'</span>');
   const lab=a.querySelector('.g-label');lab.textContent=text;
   let p=0,drag=false,moved=false,holding=false,x0=0,p0=0,t0=0,holdT=0,raf=0,msgT=0;
-  const say=m=>{clearTimeout(msgT);lab.textContent=m;},restore=()=>{lab.textContent=text;};
+  const sayL=m=>{clearTimeout(msgT);lab.textContent=m;},restore=()=>{lab.textContent=text;};
   const measure=()=>a.style.setProperty('--tx',Math.max(0,a.clientWidth-56)+'px');
   new ResizeObserver(measure).observe(a);
   const set=v=>{p=Math.max(0,Math.min(1,v));a.style.setProperty('--p',p.toFixed(3));const r=p>=.85;
-    if(r!==a.classList.contains('ready')){a.classList.toggle('ready',r);r?(say('Release'),navigator.vibrate&&navigator.vibrate(8)):restore();}};
+    if(r!==a.classList.contains('ready')){a.classList.toggle('ready',r);r?(sayL('Release'),navigator.vibrate&&navigator.vibrate(8)):restore();}};
   const back=()=>{a.classList.add('spring');set(0);setTimeout(()=>a.classList.remove('spring'),520);};
   const hold=t=>{if(!drag||moved)return;set(p+(t-t0)/850);t0=t;raf=requestAnimationFrame(hold);};
   const stop=()=>{drag=false;clearTimeout(holdT);cancelAnimationFrame(raf);a.classList.remove('holding');};
@@ -810,40 +1111,45 @@ document.querySelectorAll('a.btn,a.more').forEach(a=>{
     if(!moved&&Math.abs(dx)>6){moved=true;cancelAnimationFrame(raf);a.classList.remove('holding');x0=e.clientX;p0=p;return;}
     if(moved)set(p0+(e.clientX-x0)/Math.max(1,a.clientWidth-56));});
   a.addEventListener('pointerup',()=>{if(!drag)return;const wasHold=holding;stop();
-    if(p>=.85)go();else if(!moved&&!wasHold){a.classList.add('nudge');say('Swipe or hold');msgT=setTimeout(restore,1500);}else back();});
+    if(p>=.85)go();else if(!moved&&!wasHold){a.classList.add('nudge');sayL('Swipe or hold');msgT=setTimeout(restore,1500);}else back();});
   a.addEventListener('pointercancel',()=>{if(drag){stop();back();}});
   a.addEventListener('lostpointercapture',()=>{if(drag){stop();back();}});
   a.addEventListener('contextmenu',e=>e.preventDefault());
   a.draggable=false;a.addEventListener('dragstart',e=>e.preventDefault());
-  a.addEventListener('click',e=>{if(e.detail!==0)e.preventDefault();}); /* Enter key still opens normally */
-  function go(){set(1);a.classList.add('go');say(internal?'Going…':'Opening…');navigator.vibrate&&navigator.vibrate([10,40,18]);
+  a.addEventListener('click',e=>{if(e.detail!==0)e.preventDefault();}); /* the Enter key still opens normally */
+  function go(){set(1);a.classList.add('go');sayL(internal?'Going…':'Opening…');navigator.vibrate&&navigator.vibrate([10,40,18]);
     if(internal){const t=document.querySelector(a.getAttribute('href'));t&&t.scrollIntoView({behavior:reduce?'auto':'smooth'});}
     else{const w=window.open(a.href,'_blank');if(w)w.opener=null;else location.href=a.href;}
     setTimeout(()=>{a.classList.remove('go','ready');restore();back();},1000);}
 });
 
-/* ---------- choreography ---------- */
+/* choreography */
 function intro(){
   if(!window.gsap||reduce)return;
-  gsap.from('h1 .line > span',{yPercent:110,duration:1.1,ease:'expo.out',stagger:.1});
-  gsap.from(['.chips .chip','.lede','.ctas .glide','.scan-line'],{y:22,opacity:0,duration:.9,ease:'power3.out',stagger:.07,delay:.15});
+  gsap.from('h1 .line > span',{yPercent:110,duration:1.1,ease:'expo.out',stagger:.09});
+  gsap.from(['.brandrow','.lede','.ctas .glide','.namecard'],{y:22,opacity:0,duration:.9,ease:'power3.out',stagger:.07,delay:.2});
+  gsap.from('.lens',{scale:.85,opacity:0,duration:1.4,ease:'expo.out',delay:.1});
 }
 if(boot.classList.contains('done'))intro();
 if(!window.gsap||reduce)return;
 gsap.registerPlugin(ScrollTrigger);
-const up=(sel,trig,extra={})=>gsap.from(sel,Object.assign({y:36,opacity:.15,duration:.9,ease:'power3.out',stagger:.08,scrollTrigger:{trigger:trig||sel,start:'top 85%'}},extra));
-document.querySelectorAll('.head').forEach(h=>up(h.children,h));
-up('.bio > *','.bio');up('.idcard','.idcard');
-document.querySelectorAll('[data-count]').forEach(c=>{const o={v:0};gsap.to(o,{v:+c.dataset.count,duration:1.6,ease:'power2.out',onUpdate:()=>c.textContent=Math.round(o.v),scrollTrigger:{trigger:c,start:'top 92%'}});});
-up('.chapters .ch-text > *','.chapters',{stagger:.06});
-up('.mission-lead');up('.route li','.route',{x:-24,y:0});
+const up=(sel,trig,extra={})=>gsap.from(sel,Object.assign({y:40,opacity:0,duration:1,ease:'power3.out',stagger:.08,scrollTrigger:{trigger:trig||sel,start:'top 86%'}},extra));
+document.querySelectorAll('[data-count]').forEach(c=>{const o={v:0};gsap.to(o,{v:+c.dataset.count,duration:1.8,ease:'power2.out',onUpdate:()=>c.textContent=Math.round(o.v),scrollTrigger:{trigger:c,start:'top 94%'}});});
+up('.stat','.stats');
+document.querySelectorAll('.sec-head').forEach(h=>up(h.children,h));
+up('.map a','.map',{stagger:.04,y:24});
+document.querySelectorAll('.act-open .wrap').forEach(w=>up(w.children,w,{stagger:.1,y:50}));
+document.querySelectorAll('.case').forEach(c=>{up(c.querySelectorAll('.txt > *'),c,{stagger:.07});
+  gsap.from(c.querySelector('.visual'),{y:80,opacity:0,rotateX:12,duration:1.3,ease:'expo.out',scrollTrigger:{trigger:c,start:'top 80%'}});});
+document.querySelectorAll('.interlude p').forEach(p=>gsap.from(p,{opacity:0,y:30,filter:'blur(8px)',duration:1.2,ease:'power2.out',scrollTrigger:{trigger:p,start:'top 85%'}}));
+up('.eye','.eye',{scale:.7,y:0,duration:1.6,ease:'expo.out'});
+up('.isi .title > *','.isi .title');up('.isi .quote');up('.pillar','.pillars');up('.journey > div','.journey');up('.milestones > div','.milestones',{stagger:.06});
+up('.arsenal span','.arsenal',{stagger:.04,y:16});
+up('.route li','.route',{x:-24,y:0});
 gsap.fromTo('.route',{'--route':0},{'--route':1,ease:'none',scrollTrigger:{trigger:'.route',start:'top 75%',end:'bottom 60%',scrub:true}});
-up('.skill','.skills');
-document.querySelectorAll('.track').forEach(tr=>{const lv=getComputedStyle(tr).getPropertyValue('--lv');gsap.fromTo(tr,{'--lv':0},{'--lv':lv,duration:1.4,ease:'power3.out',scrollTrigger:{trigger:tr,start:'top 92%'}});});
 up('.power','.power',{scale:.8,y:0});
 addEventListener('load',()=>ScrollTrigger.refresh());
 })();
 </script>
-
 </body>
 </html>
